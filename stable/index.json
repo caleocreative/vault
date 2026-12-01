@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-01T11:11:42Z",
+  "generated": "2026-12-01T11:19:18Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -74,6 +74,30 @@
             }
           },
           "digest": "sha256:7d4df884702399a0b621102f2171d9335e61f8381dee77e45600bcb54b6da0ed",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "inserter",
+      "kind": "tool",
+      "name": "Inserter",
+      "summary": "Puts an Extractor backup back where Resolume, Chaser, StageFlow and the VJ Toolkit expect it, also on another computer.",
+      "description": "Puts an Extractor backup back where Resolume, Chaser, StageFlow and the VJ Toolkit expect it, also on another computer. Shows first what each file does.",
+      "works_with": [],
+      "category": "backup",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-01",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/inserter-1.0.0/inserter-1.0.0.zip",
+              "sha256": "67b5b08fe1d5cd7157170675094e70ce6b3b17abcca956d40aefbc74847c3b94",
+              "size": 88489
+            }
+          },
+          "digest": "sha256:82159e6c31e1ca3fa9e200c154f69eee71e05179ace5eec847bef71c432abdb3",
           "min_launcher": "1.0.0"
         }
       ]
