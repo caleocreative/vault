@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-01T14:52:07Z",
+  "generated": "2026-12-01T15:22:04Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -124,6 +124,32 @@
             }
           },
           "digest": "sha256:82159e6c31e1ca3fa9e200c154f69eee71e05179ace5eec847bef71c432abdb3",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "ma_sprites",
+      "kind": "tool",
+      "name": "MA Sprites",
+      "summary": "A GIF, a video or a few pictures as a little animated pixel-art window on grandMA3: crop, scale, fewer colours, a preview, then send it to the console over...",
+      "description": "A GIF, a video or a few pictures as a little animated pixel-art window on grandMA3: crop, scale, fewer colours, a preview, then send it to the console over OSC or export the plugin. The animation runs on the console, without the toolkit.",
+      "works_with": [
+        "ma3"
+      ],
+      "category": "fun",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-01",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ma_sprites-1.0.0/ma_sprites-1.0.0.zip",
+              "sha256": "96bc5f7290d97bc1127ad30bda3fdb8e3d8856ed95652a8ab4685e4857ed54a4",
+              "size": 119388
+            }
+          },
+          "digest": "sha256:8a683352299c04d08d2aac5028b5ae965c384fb418f763be1f79360187f9c7aa",
           "min_launcher": "1.0.0"
         }
       ]
