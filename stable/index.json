@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-01T11:19:18Z",
+  "generated": "2026-12-01T13:19:34Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -26,6 +26,32 @@
             }
           },
           "digest": "sha256:4c4a3e7e236eae6b621142f53d8da1a5bece6c2ec9b8a7f9a030321376f43bc6",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "crash_guard",
+      "kind": "tool",
+      "name": "Crash Guard",
+      "summary": "Watches Resolume while you play.",
+      "description": "Watches Resolume while you play. If it crashes, Crash Guard starts it again and brings back the clips that were on.",
+      "works_with": [
+        "resolume"
+      ],
+      "category": "backup",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-01",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/crash_guard-1.0.0/crash_guard-1.0.0.zip",
+              "sha256": "9ff83f1d4b4d94a060d45f5dd4debabfc633feb5396d08e55ef3af2ac8b7d856",
+              "size": 94473
+            }
+          },
+          "digest": "sha256:27ddbffd275083acb2df209d8f77b40a5a1458c55b0644ded3c50a8cae79130d",
           "min_launcher": "1.0.0"
         }
       ]
