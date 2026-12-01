@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-01T13:19:34Z",
+  "generated": "2026-12-01T14:52:07Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -124,6 +124,30 @@
             }
           },
           "digest": "sha256:82159e6c31e1ca3fa9e200c154f69eee71e05179ace5eec847bef71c432abdb3",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "timebox",
+      "kind": "tool",
+      "name": "Timebox",
+      "summary": "The timetable of a show: who is on stage, how long still, who is next.",
+      "description": "The timetable of a show: who is on stage, how long still, who is next. Runs without its window, reports every set change to Gateway and can serve a stage display to a screen in the venue.",
+      "works_with": [],
+      "category": "show",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-01",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/timebox-1.0.0/timebox-1.0.0.zip",
+              "sha256": "be32493b50aacc5f3dd6238ffc1aaffb7e2329ca431b21f233537bc3482dc4f7",
+              "size": 129401
+            }
+          },
+          "digest": "sha256:7186cf7602fc694853904b2bd492345297843b028fdf049defc3d950d026dcdd",
           "min_launcher": "1.0.0"
         }
       ]
