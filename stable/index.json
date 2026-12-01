@@ -2,6 +2,81 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-01T09:23:30Z",
-  "packages": []
+  "generated": "2026-12-01T11:11:42Z",
+  "packages": [
+    {
+      "id": "av_sync_test",
+      "kind": "tool",
+      "name": "AV Sync Test",
+      "summary": "Signal generator for audio/video sync and latency calibration: a flash and a beep on the same frame, on the screen, an output window and NDI.",
+      "description": "Signal generator for audio/video sync and latency calibration: a flash and a beep on the same frame, on the screen, an output window and NDI.",
+      "works_with": [
+        "ndi"
+      ],
+      "category": "prep",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-01",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/av_sync_test-1.0.0/av_sync_test-1.0.0.zip",
+              "sha256": "a71200f51d5a6fe5da9f3cf11a8b227fa2f1ce0f8009058165834e6cd0e91211",
+              "size": 104897
+            }
+          },
+          "digest": "sha256:4c4a3e7e236eae6b621142f53d8da1a5bece6c2ec9b8a7f9a030321376f43bc6",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "envelope_editor",
+      "kind": "tool",
+      "name": "Enveloper",
+      "summary": "Edit and create Resolume envelope presets with precise control, or import grandMA3 phaser shapes.",
+      "description": "Edit and create Resolume envelope presets with precise control, or import grandMA3 phaser shapes.",
+      "works_with": [],
+      "category": "prep",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-01",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/envelope_editor-1.0.0/envelope_editor-1.0.0.zip",
+              "sha256": "fcb863aaa0134e2afc0a168974dfc9444a23e407161d1889b1d1d3d768a5775a",
+              "size": 100039
+            }
+          },
+          "digest": "sha256:250e957c3816c7c88622c03237e420b09474364f30c129c73b99b8fdac47dcf5",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "extractor",
+      "kind": "tool",
+      "name": "Extractor",
+      "summary": "Backs up Resolume, Chaser, StageFlow and the VJ Toolkit saves into one dated folder or zip, and puts them back.",
+      "description": "Backs up Resolume, Chaser, StageFlow and the VJ Toolkit saves into one dated folder or zip, and puts them back. Makes a silent daily backup.",
+      "works_with": [],
+      "category": "backup",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-01",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/extractor-1.0.0/extractor-1.0.0.zip",
+              "sha256": "32df9b9dfc1dbb37bc7baa3ba3bc9f024bd83d63d34f3eff8990664e12222bc2",
+              "size": 100801
+            }
+          },
+          "digest": "sha256:7d4df884702399a0b621102f2171d9335e61f8381dee77e45600bcb54b6da0ed",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    }
+  ]
 }
