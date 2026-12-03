@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-03T00:11:28Z",
+  "generated": "2026-12-03T03:35:18Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -205,5 +205,25 @@
         }
       ]
     }
-  ]
+  ],
+  "launcher": {
+    "version": "1.0.0",
+    "notes": "",
+    "download": {
+      "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.0/VJ-Toolkit-1.0.0-macos-arm64.dmg",
+      "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.0/VJ-Toolkit-1.0.0-windows-x64-setup.exe"
+    },
+    "files": {
+      "macos": {
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.0/VJ-Toolkit-1.0.0-macos-arm64.zip",
+        "sha256": "c7d9b57f1a74afeddfdc0e81d1be5ffa92ff334d211cad5f45dcc05b3b365da8",
+        "size": 221645962
+      },
+      "windows": {
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.0/VJ-Toolkit-1.0.0-windows-x64-setup.exe",
+        "sha256": "e4e56476cb92346a82385d75aa5ffe71955aae5e86694f149cf839be1affeeba",
+        "size": 178055187
+      }
+    }
+  }
 }
