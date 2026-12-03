@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-02T23:56:09Z",
+  "generated": "2026-12-03T00:00:12Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -150,6 +150,33 @@
             }
           },
           "digest": "sha256:8a683352299c04d08d2aac5028b5ae965c384fb418f763be1f79360187f9c7aa",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "remapper",
+      "kind": "tool",
+      "name": "ReMapper",
+      "summary": "Resolume's Advanced Output with snapping, align, arrays and splits, written back into real presets.",
+      "description": "Resolume's Advanced Output with snapping, align, arrays and splits, written back into real presets. The Testmap on the same slices goes to a display, a file or NDI.",
+      "works_with": [
+        "resolume",
+        "ndi"
+      ],
+      "category": "mapping",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-03",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/remapper-1.0.0/remapper-1.0.0.zip",
+              "sha256": "913074bfc24bdc5d3393e6874f664a854a02dcc6710f2d865ab0ed5916e49f22",
+              "size": 202897
+            }
+          },
+          "digest": "sha256:31902fbf1858f45c050cd70951292788f02522687e10a219e3ccd043dfab706e",
           "min_launcher": "1.0.0"
         }
       ]
