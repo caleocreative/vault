@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-03T00:10:59Z",
+  "generated": "2026-12-03T00:11:28Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -52,6 +52,30 @@
             }
           },
           "digest": "sha256:27ddbffd275083acb2df209d8f77b40a5a1458c55b0644ded3c50a8cae79130d",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "envelope_editor",
+      "kind": "tool",
+      "name": "Enveloper",
+      "summary": "Edit and create Resolume envelope presets with precise control, or import grandMA3 phaser shapes.",
+      "description": "Edit and create Resolume envelope presets with precise control, or import grandMA3 phaser shapes.",
+      "works_with": [],
+      "category": "prep",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-03",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/envelope_editor-1.0.0/envelope_editor-1.0.0.zip",
+              "sha256": "25c7b237748caa2f0db39e64c00f17993c04f58d0e1dacade60e5c2602cb29a9",
+              "size": 100388
+            }
+          },
+          "digest": "sha256:59872f4708330d3f92cf708e8c746c1ef78e55fded7e7a6e4ced7bfc1c5462fd",
           "min_launcher": "1.0.0"
         }
       ]
