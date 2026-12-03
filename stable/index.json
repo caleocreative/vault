@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-03T03:35:18Z",
+  "generated": "2026-12-03T03:36:27Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -52,6 +52,36 @@
             }
           },
           "digest": "sha256:27ddbffd275083acb2df209d8f77b40a5a1458c55b0644ded3c50a8cae79130d",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "deck_control",
+      "kind": "tool",
+      "name": "Deck Control",
+      "summary": "Your Stream Deck as a Resolume controller: drag clips, columns and effects onto keys.",
+      "description": "Your Stream Deck as a Resolume controller: drag clips, columns and effects onto keys. Every key is a pair of nodes in Gateway, so it can be extended there.",
+      "works_with": [
+        "resolume",
+        "streamdeck"
+      ],
+      "requires": [
+        "gateway"
+      ],
+      "category": "control",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-03",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/deck_control-1.0.0/deck_control-1.0.0.zip",
+              "sha256": "c89717bb9a6acb037d72c16e1fd68f65afd85e1efd1521bb541705169322b743",
+              "size": 150567
+            }
+          },
+          "digest": "sha256:1fbedb64e3a585833fb38e7bea98ae66e3733ce95ef87ec9d8c7e711eb50cc99",
           "min_launcher": "1.0.0"
         }
       ]
