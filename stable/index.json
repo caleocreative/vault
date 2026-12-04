@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-04T11:43:56Z",
+  "generated": "2026-12-04T16:55:32Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -208,6 +208,45 @@
           },
           "digest": "sha256:31902fbf1858f45c050cd70951292788f02522687e10a219e3ccd043dfab706e",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "sliders",
+      "kind": "ffgl",
+      "name": "Sliders",
+      "category": "Effects",
+      "summary": "Ten free sliders to map and send out.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) with ten sliders and no look of its own: the clip passes through bit for bit, in 8 and 16 bit. The sliders are there to be mapped. Resolume sends every move over its OSC output, so a slider in Resolume can drive something outside it, like the offset knob of LTC Cues, and like any other parameter it takes MIDI, OSC and the dashboard. Every slider runs from 0 to 1 and starts in the middle. Successor of CC Control Sliders; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Sliders.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-1.jpg",
+          "sha256": "d51b81536feecc3bda2beb8ed1e7b429c5c53c6d89231bf45d01d7a34f59d2e6",
+          "size": 70137,
+          "caption": "The ten sliders in Resolume, from 0 to 1, each starts in the middle"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-2.jpg",
+          "sha256": "da0535257cfaf247150e1829c5cf6af071b6ae7e76015b49714af9611e5c352e",
+          "size": 53757,
+          "caption": "A slider sent over OSC sets the cue offset in LTC Cues"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-04",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-windows.zip",
+              "sha256": "7dff73a7c212287b7c94d11b0ca874ee35e436d176b774f4a9a90556888019fb",
+              "size": 472771
+            }
+          }
         }
       ]
     },
