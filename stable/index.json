@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-04T16:55:32Z",
+  "generated": "2026-12-04T17:05:55Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -245,6 +245,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-windows.zip",
               "sha256": "7dff73a7c212287b7c94d11b0ca874ee35e436d176b774f4a9a90556888019fb",
               "size": 472771
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-macos.zip",
+              "sha256": "f5dc80a4a790e4d9717e54045c66453c557293da5f7f7603cf4db99903015904",
+              "size": 128815
             }
           }
         }
