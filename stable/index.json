@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-03T04:37:00Z",
+  "generated": "2026-12-04T11:43:56Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -208,6 +208,30 @@
           },
           "digest": "sha256:31902fbf1858f45c050cd70951292788f02522687e10a219e3ccd043dfab706e",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "stage_previz",
+      "kind": "tool",
+      "name": "Stage Previz",
+      "summary": "Preview your Resolume Advanced Output in 3D: every slice a screen on the real stage, live over NDI, Syphon or Spout, with cameras and a fast realtime render.",
+      "description": "Preview your Resolume Advanced Output in 3D: every slice a screen on the real stage, live over NDI, Syphon or Spout, with cameras and a fast realtime render. AI agents place the slices from stage drawings.",
+      "works_with": [],
+      "category": "mapping",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-04",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/stage_previz-1.0.0/stage_previz-1.0.0.zip",
+              "sha256": "e508c5711225fe028a1b3b2334af63b823944c6facf1706e9d718764207ad61e",
+              "size": 506943
+            }
+          },
+          "digest": "sha256:8d8a3c4cd976115770cfc58f69944857321473e10e42b2fa43185be06b9cc2d7",
+          "min_launcher": "1.0.1"
         }
       ]
     },
