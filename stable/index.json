@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-04T17:05:55Z",
+  "generated": "2026-12-08T19:22:59Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -27,6 +27,32 @@
           },
           "digest": "sha256:4c4a3e7e236eae6b621142f53d8da1a5bece6c2ec9b8a7f9a030321376f43bc6",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "bridge-script",
+      "kind": "ae-script",
+      "name": "Bridge Script",
+      "category": "After Effects",
+      "summary": "Bridge as a plain script file, without the dockable preview.",
+      "description": "The plain variant of Bridge: one script file for After Effects' own panel folder, without the big preview of the dockable panel. Load a Resolume Advanced Output XML and, if you use it, a StageFlow document. It builds the same comps as the panel: one comp per slice, the composition with every slice in place, a preview of every output with rotation, flip, polygons and masks, pixel fixtures with their LED look, the StageFlow stage and every look mapped onto the composition. Build again after a change in Resolume: the comps are updated in place, your own layers stay, nothing is deleted. In After Effects it is called VJTK Bridge.jsx, at the bottom of the Window menu.",
+      "works_with": [
+        "aftereffects",
+        "resolume"
+      ],
+      "requires_restart": "After Effects",
+      "versions": [
+        {
+          "version": "4.0.2",
+          "released": "2026-12-08",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/bridge-script-4.0.2/bridge-script-4.0.2.zip",
+              "sha256": "e5dc17b9ace42f6e0245b8f55ffc4c357d5b295cd87e5be332fc6dfdea662ecc",
+              "size": 32578
+            }
+          }
         }
       ]
     },
