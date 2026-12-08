@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-08T19:22:59Z",
+  "generated": "2026-12-08T20:23:50Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -27,6 +27,65 @@
           },
           "digest": "sha256:4c4a3e7e236eae6b621142f53d8da1a5bece6c2ec9b8a7f9a030321376f43bc6",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "kind": "ae-extension",
+      "name": "Bridge",
+      "category": "After Effects",
+      "summary": "Builds After Effects comps from a Resolume Advanced Output preset and StageFlow.",
+      "description": "A dockable panel for After Effects 2025 and 2026. Pick a Resolume Advanced Output preset and, if you use it, a StageFlow document. The preview shows the composition, every output and the stage, you can zoom and move in it, and you tick the screens and looks you want. One click builds the After Effects project: one comp per slice, the composition with every slice in place, every output with rotation, flip, polygons and masks, pixel fixtures with their LED look, the StageFlow stage and every look mapped onto the composition. Build again after a change in Resolume: the comps are updated in place, your own layers stay, nothing is deleted. In After Effects you find it under Window > Extensions > VJTK Bridge.",
+      "works_with": [
+        "aftereffects",
+        "resolume"
+      ],
+      "requires_restart": "After Effects",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-4.0.2/bridge-4.0.2-1.png",
+          "sha256": "a2ebaa8eb5529fbe29b850b0c558aeb4a05882881e01964487a36c12bf85162e",
+          "size": 185576,
+          "caption": "Input: every slice of the preset on the composition, in the colour of its test pattern, pixel fixtures included"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-4.0.2/bridge-4.0.2-2.png",
+          "sha256": "b94b28559883d1f37bb6e41fbf436b0289c370ccb6f0645779a874daf17c434d",
+          "size": 126419,
+          "caption": "Output: what every screen sends, here the two pillars turned by 90 degrees to save room"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-4.0.2/bridge-4.0.2-3.png",
+          "sha256": "e00e44057af47ef5a2bf507e161cb7987e8681398b60520f47d513ad36e894bb",
+          "size": 132488,
+          "caption": "Stage: the looks of the StageFlow document, each with its focals and the slices they fill"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-4.0.2/bridge-4.0.2-4.png",
+          "sha256": "d04cef35a73f7f127733d5c16add9d73288628c35eb3729727ebf7987c3d9717",
+          "size": 287824,
+          "caption": "Zoom and move the preview: 24 pixel tubes of 120 pixels each, a double click on a row jumps to it"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-4.0.2/bridge-4.0.2-5.png",
+          "sha256": "54bf367740b07a3042ff2fad22ea059c3c1d34735a000b8d2151b03a6dbbf2a7",
+          "size": 211568,
+          "caption": "What one build makes in After Effects, here for the demo stage: 74 comps in five folders"
+        }
+      ],
+      "versions": [
+        {
+          "version": "4.0.2",
+          "released": "2026-12-08",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/bridge-4.0.2/bridge-4.0.2-windows.zip",
+              "sha256": "b8337ad18e3be24f383b42e15391d1d576d0770dff18692434f139df24abfc99",
+              "size": 508105
+            }
+          },
+          "min_launcher": "1.0.4"
         }
       ]
     },
