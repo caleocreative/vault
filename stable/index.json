@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-08T20:23:50Z",
+  "generated": "2026-12-11T23:43:50Z",
   "packages": [
     {
       "id": "av_sync_test",
@@ -83,6 +83,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/bridge-4.0.2/bridge-4.0.2-windows.zip",
               "sha256": "b8337ad18e3be24f383b42e15391d1d576d0770dff18692434f139df24abfc99",
               "size": 508105
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/bridge-4.0.2/bridge-4.0.2-macos.zip",
+              "sha256": "8f71425998b432bba36f761b6dcb21c2964813ed032efc624bde81eb4352a667",
+              "size": 502689
             }
           },
           "min_launcher": "1.0.4"
