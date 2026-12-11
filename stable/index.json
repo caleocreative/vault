@@ -2,8 +2,62 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-11T23:43:50Z",
+  "generated": "2026-12-11T23:52:30Z",
   "packages": [
+    {
+      "id": "ascii",
+      "kind": "ffgl",
+      "name": "ASCII",
+      "category": "Effects",
+      "summary": "Turns any clip into live ASCII art.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that draws the clip as characters in a grid, live and at any size. Four glyph sets: Classic ASCII (from . to @ as the picture gets brighter), Binary (0 and 1), Blocks and Dots. Characters in the clip's own colour or in one tint, on an optional dim background. Glyph Jitter lets single characters flicker on their own beat, Edge Boost makes outlines denser, Cell Size and Cell Aspect set the grid, Mix blends back to the clip. The grid scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC ASCII; it has its own ID, so both can stay installed. In Resolume it is called VJTK - ASCII.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-1.jpg",
+          "sha256": "7ab221f2714fe976cea5bb53f232029b986a5f50ead392aede5f20ee12fd70f2",
+          "size": 539730,
+          "caption": "Classic ASCII in the clip's own colours",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-1-before.jpg",
+            "sha256": "361b4e7940278fbe3063f68d3613000d4cb36c5686ceec255ae3872a1dad011f",
+            "size": 175912
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-2.jpg",
+          "sha256": "12ed07c45e84e2c4fb3e9358d920bceeee47993afa4711c66caa5bc0f2adebf3",
+          "size": 474311,
+          "caption": "Mono Tint in VJ Toolkit yellow, smaller cells",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-2-before.jpg",
+            "sha256": "807aca39dfc9f0ac1807a7228c4c5735b40218a605f5441854ab4fa3013a98ab",
+            "size": 204231
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-12",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-macos.zip",
+              "sha256": "cc3be4c7f39467fba776b6f176f45a5cb0051fff94059ba2895811f1206ba603",
+              "size": 138476
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-windows.zip",
+              "sha256": "68a98f606035c18d3d2e2bf0397bdfd496b311c2befa6d7a80c1f658c8ed3584",
+              "size": 498205
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "av_sync_test",
       "kind": "tool",
@@ -27,6 +81,50 @@
           },
           "digest": "sha256:4c4a3e7e236eae6b621142f53d8da1a5bece6c2ec9b8a7f9a030321376f43bc6",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "b2b2b2b2b",
+      "kind": "ffgl",
+      "name": "b2b2b2b2b",
+      "category": "Sources",
+      "summary": "Load up to five pictures into one clip, each one placed, sized, turned and faded on its own.",
+      "description": "A Resolume source (FFGL 2.1, Windows and Mac) with five picture slots, for the logos of a back to back set or anything else that belongs side by side. Each slot takes a PNG, JPEG, BMP or TGA and has its own Position X and Y (0 is the left or bottom edge, 1 the right or top edge), Size (1 is as large as the picture fits into the composition), Rotation and Opacity. Out of the box the five sit side by side without touching. Each picture can also go into a slice of the Advanced Output: pick it in the Slice list (read from Resolume like in Letrix), the picture sits in the middle of the slice as large as fits, turns with a turned slice, and is cut at the slice's edges when you make it larger. Pictures are read in the background and appear when they are ready, the previous one stays until then, so the output never stutters, also with very large files. Transparent PNGs keep clean edges. Everything is saved with the composition; a missing file shows next to its slot. Successor of CC Back2Back with three slots; it has its own ID, so both can stay installed. In Resolume it is called VJTK - b2b2b2b2b and sits under Sources.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.0/b2b2b2b2b-1.1.0-1.jpg",
+          "sha256": "60df4530570313605d34e1b0f4daa585f18f14fed6c4b0b48ca31b2bce8c989a",
+          "size": 85769,
+          "caption": "Five pictures side by side: the logos of a b2b set, each in its own slot"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.0/b2b2b2b2b-1.1.0-2.jpg",
+          "sha256": "5a4d056f8c44ef09412b7056539761cf25700b8705040d54ff1ec4e1472a6e40",
+          "size": 115255,
+          "caption": "Every picture placed, sized, turned and faded on its own"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-12",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.0/b2b2b2b2b-1.1.0-macos.zip",
+              "sha256": "e4215af9a46e010988a9e879e5711bfe4eaa4927f3efc1b343cfe4d199ab4b4d",
+              "size": 319880
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.0/b2b2b2b2b-1.1.0-windows.zip",
+              "sha256": "aefae883578a59d8c2da5ff6538179987a1caf34c3757a2c81f69cb1dc3612a1",
+              "size": 691657
+            }
+          }
         }
       ]
     },
@@ -225,6 +323,114 @@
       ]
     },
     {
+      "id": "glitch",
+      "kind": "ffgl",
+      "name": "Glitch",
+      "category": "Effects",
+      "summary": "Breaks any clip into glitch tiles and jumping blocks.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that cuts the clip into tiles, each holding a small copy of the picture, lets strips and blocks jump sideways, splits red, green and blue apart and lets the picture wobble. Seven controls: Amount sets everything at once, Warp, Cell Size, Blocks, RGB Split and Wobble set the parts, Speed lets the wobble flow and the blocks jump. Everything scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC Filtr Glitch, in one pass and lighter on the graphics card; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Glitch.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-1.jpg",
+          "sha256": "7198497d750595764dd27748e9424825699fc8760c0ef24b822606328e3cb7d9",
+          "size": 307025,
+          "caption": "Blocks only, without the tiles",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-1-before.jpg",
+            "sha256": "26627899036d3e444c51fbfdedd52eb76ab1235512f610f8fea6500c676e3159",
+            "size": 206371
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-2.jpg",
+          "sha256": "10eab74c9487bbdd47b6daf345cf1f45777c5b6a2fa37f231ae882294b1d9f22",
+          "size": 265560,
+          "caption": "Four large tiles with blocks",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-2-before.jpg",
+            "sha256": "32a3bb07bd0cc2901760d23bda873539c93514416a848056b37f5ee84e1a7982",
+            "size": 179174
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-12",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-macos.zip",
+              "sha256": "856d18ae93747986189dfa87952b6b3cb2138af04f70bf2b84902df1b39190bf",
+              "size": 137679
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-windows.zip",
+              "sha256": "28a6c8f605ca8bebce19f63ae54753cf2c76b0646fcfe9a66b8cef843d3cf7dd",
+              "size": 498138
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "heatmap",
+      "kind": "ffgl",
+      "name": "Heatmap",
+      "category": "Effects",
+      "summary": "Turns any clip into a live thermal camera picture.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that reads the brightness of the clip as temperature and paints it in a thermal camera palette, live and at any size. Nine palettes: White Hot, Black Hot, Ironbow, Rainbow HC, Arctic, Lava, Amber, RGB and Off Red. Contrast steepens the temperature curve, Input Cycle turns the palette round, Keep Black leaves the coldest parts black. Soften blurs the temperature like a cheap sensor, cleanly and without grain; Soften by Luma blurs only the warm parts. The Sensor group adds the look of a real camera: Cell Size, blocky Sensor Noise, Sensor Warp and Sensor Speed. Mix blends back to the clip. Everything scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC Heatmap; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Heatmap.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-1.jpg",
+          "sha256": "0ab56cb47737afbb2b8bd24ffeb94a0296e9af3c36b230e5338abe81cf6fe469",
+          "size": 274235,
+          "caption": "Ironbow, the classic thermal camera palette",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-1-before.jpg",
+            "sha256": "5d92acf27a3d0fed2e6d2f02076da1b0dcee6dcf8be8f136044ac91fb22ae72d",
+            "size": 223514
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-2.jpg",
+          "sha256": "ea3dc614cac0592b90e1d19f25e5c08f2d0a22f204675ac9292d7f9c29df8cfb",
+          "size": 347826,
+          "caption": "Rainbow HC",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-2-before.jpg",
+            "sha256": "7ba5892514f3b57a6efbaf3214cf89562b9f4f22b48d5b14ae705ddd82926059",
+            "size": 201427
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-12",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-macos.zip",
+              "sha256": "bc33b2476c6c504616ee4fd82c2a38ea8a3688a4ba50066b52e7d7854b8891ba",
+              "size": 141597
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-windows.zip",
+              "sha256": "b138778bef87cecc00772152586873d0c3920fcd75b4220cbb5c93655b75301d",
+              "size": 499381
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "inserter",
       "kind": "tool",
       "name": "Inserter",
@@ -245,6 +451,62 @@
           },
           "digest": "sha256:82159e6c31e1ca3fa9e200c154f69eee71e05179ace5eec847bef71c432abdb3",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "letrix",
+      "kind": "ffgl",
+      "name": "Letrix",
+      "category": "Effects",
+      "summary": "Swiss poster type: typo and texture animation that reacts to your slices.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac). Letrix reads the slices of your Advanced Output and makes every screen one panel of an elastic grid: boxes spring to new sizes on the beat, the type stretches to fill them, contents jump as hard cuts and new grids scatter or sweep across all screens. Modes Grid, Letters, Stack and Relay, or Mix, where every slice runs its own mode and they swap on the jumps. Colour bars that multiply or screen over the type, pictures from the clip or a folder inside boxes, gaps and letters, type as a mask, grain, toner noise and rough edges. Draws only inside the slices or over the whole composition. Runs on Resolume's beat, on its own tempo or on the audio. In Resolume it is called VJTK - Letrix.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/letrix-2.3.0/letrix-2.3.0-1.jpg",
+          "sha256": "c754a385cd67b01bf3aab39067d01ec1d193baba642f8d4f766afe7ad456155d",
+          "size": 323322,
+          "caption": "Grid: every slice of the Advanced Output is one panel of the poster, neon bars over the type"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/letrix-2.3.0/letrix-2.3.0-2.jpg",
+          "sha256": "97323c0dfad995ef3a4c3b64ed22f293f898506785aa016784a54cf6ba357c69",
+          "size": 399304,
+          "caption": "Mix: every slice runs its own mode, and they swap on the jumps"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/letrix-2.3.0/letrix-2.3.0-3.jpg",
+          "sha256": "98a66166c1c125488baaccef6778582b9ebc379ae4f3e62941f0b088025cd8aa",
+          "size": 440193,
+          "caption": "Letters: one letter per box, stretched to fill it, inverted to neon yellow"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/letrix-2.3.0/letrix-2.3.0-4.jpg",
+          "sha256": "2861919dc2753253700d51d1abc57305d225d71f391005d47dfaadd9742ff4df",
+          "size": 421736,
+          "caption": "Slices Only: background, toner noise and inverted type only where your screens are"
+        }
+      ],
+      "versions": [
+        {
+          "version": "2.3.0",
+          "released": "2026-12-12",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/letrix-2.3.0/letrix-2.3.0-macos.zip",
+              "sha256": "bb12e5222b03529a327385d4d487d8c4ac7ac89fff195c15232d0e5d1faa1738",
+              "size": 551765
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/letrix-2.3.0/letrix-2.3.0-windows.zip",
+              "sha256": "4b3c30b7a3ef86175400d5b42bef7c7cff3c2cba9624fee5bfd86a7406ed359d",
+              "size": 812654
+            }
+          }
         }
       ]
     },
@@ -271,6 +533,103 @@
           },
           "digest": "sha256:8a683352299c04d08d2aac5028b5ae965c384fb418f763be1f79360187f9c7aa",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "pixelsort",
+      "kind": "ffgl",
+      "name": "PixelSort",
+      "category": "Effects",
+      "summary": "Melts any clip into long sorted pixel streaks, live.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) for the classic pixel sorting look. Along any angle, the runs of pixels whose brightness (or hue, saturation, red, green, blue) lies between two thresholds are truly sorted on the graphics card, however long they are, every frame. Affect sorts what is inside or outside the thresholds, Sort By picks the value the pixels are ordered by, Order runs dark to bright, bright to dark or mirrored. Stretch pulls the streaks further, Smooth calms them, Pop adds colour and contrast, Pixel Size and Blocks give a chunky pixel-art grid, Gradient and Matte show the streaks as ramps or as a mask. Grow, Cycle, Feather and Noise make the streaks move. Sizes scale with the picture, so preview, 1080p and 4K look the same. Successor of CC Pixel Sort; it has its own ID, so both can stay installed. In Resolume it is called VJTK - PixelSort.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-1.jpg",
+          "sha256": "2e2db22ae6bb89bf396052c1e52266ca45b816930773e64eb7d713c895177f3e",
+          "size": 260994,
+          "caption": "Sideways, everything but the darkest and brightest parts sorted, a little Stretch",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-1-before.jpg",
+            "sha256": "c77405f1870cd7edd123840e2af23264553d04d9afe08bb35c990d57ed952375",
+            "size": 210585
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-2.jpg",
+          "sha256": "802f10a0760925df6079fcafec2fead8901116e8015a63045fb7de6ea5cb2ba2",
+          "size": 172314,
+          "caption": "Downwards with Noise, the streaks break at moving places",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-2-before.jpg",
+            "sha256": "81d85a5ba4448018284b8b69588f1c400e0afddeb35369282a096666030e3696",
+            "size": 213002
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-12",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-macos.zip",
+              "sha256": "18f6baab9fe2ed73cbd22e3fe88a47ab58d4323243987a678743c93e48d95c3d",
+              "size": 145940
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-windows.zip",
+              "sha256": "34a95331f9fdfb385db6e700529ecda77f8992f343dac0c086e70946d6af8972",
+              "size": 501733
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "refract",
+      "kind": "ffgl",
+      "name": "Refract",
+      "category": "Effects",
+      "summary": "Puts the clip behind fluted glass, waves, bubbles or bricks.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that shows the clip through a glass pane, live and at any size. Five maps shape the glass: Lamellas (fluted glass), Waves, Bubbles, Bricks or your own picture as a map (Custom File, PNG, JPEG, BMP or TGA, 16-bit PNGs keep their fine steps). Displace sets how far the clip moves inside the glass and Angle turns the glass. Dispersion and Spread split the colours where the glass bends most, Frost makes it frosted glass. Light Angle, Diffuse, Specular, Shininess and Edge Focus put light and shade on the glass edges, Mix blends back to the clip. The look is the same in the preview, a 1080p clip and a 4K output, and Frost stays cheap even at full strength. A map file is read in the background, so loading one never makes the output stutter. Successor of CC Glass Refract; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Refract.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-1.jpg",
+          "sha256": "5cc708145b56e63452ad946058b2156b7af0b24c5e3fb7a99bf66426dd54f347",
+          "size": 442008,
+          "caption": "Lamellas: fluted glass with colour fringes",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-1-before.jpg",
+            "sha256": "7fafcb4425ab840a13b3ae4a863a324a6d6b7f8aa4735e7e5a7ab38b17da46d5",
+            "size": 221526
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-12",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-macos.zip",
+              "sha256": "0a110af641601cded335798e75057ba581fde6fe2e5fd05695c90c1a280bf4cd",
+              "size": 249453
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-windows.zip",
+              "sha256": "9c36f9b5421b5397bcdad3c89dac2af1685cb5b642be2e0d7b5a7d7be23d6e32",
+              "size": 598140
+            }
+          }
         }
       ]
     },
