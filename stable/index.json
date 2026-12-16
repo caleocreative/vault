@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:51:13Z",
+  "generated": "2026-12-16T20:54:14Z",
   "packages": [
     {
       "id": "ascii",
@@ -310,29 +310,42 @@
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.1.0/copycat-1.1.0-1.jpg",
           "sha256": "582984fb69bf769301a98a399cdb72917a1331e9f725b23ebb33a79c5717ed84",
           "size": 262384,
           "caption": "Kaleido look with round clips",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-1-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.1.0/copycat-1.1.0-1-before.jpg",
             "sha256": "f2ea66ada7721498d94e9a99a783ea44dbee658222f78979f5b51d3fcfed3b5b",
             "size": 183695
           }
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.1.0/copycat-1.1.0-2.jpg",
           "sha256": "c7e6424bbd74ab948da4516759d26116dfa59ed218c2d6d1dc9c8d3c6be2397c",
           "size": 193423,
           "caption": "Feathers look",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-2-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.1.0/copycat-1.1.0-2-before.jpg",
             "sha256": "14ddc6e687a7d9d837f75fbee85e3f06142f1d0dfc0db88e766ce033e01711b8",
             "size": 171322
           }
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-16",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.1.0/copycat-1.1.0-windows.zip",
+              "sha256": "6aad5028258708d5061b20c0f4cff0a93a1e3fa3afbdceca65fc0f25d2d3d041",
+              "size": 669323
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 10
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-16",
