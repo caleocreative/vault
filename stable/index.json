@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:29:02Z",
+  "generated": "2026-12-16T20:29:24Z",
   "packages": [
     {
       "id": "ascii",
@@ -465,6 +465,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-windows.zip",
               "sha256": "87b951e4f760317d7def5021d80ad0400bed8dd8ad588d64c7bede0fbe5e7279",
               "size": 498059
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-macos.zip",
+              "sha256": "f6deded411902528f965a3008afaf327341493ed243d4565adb4a6c0853b17ab",
+              "size": 138195
             }
           }
         }
