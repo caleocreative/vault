@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-11T23:52:30Z",
+  "generated": "2026-12-16T19:22:52Z",
   "packages": [
     {
       "id": "ascii",
@@ -381,37 +381,59 @@
       "kind": "ffgl",
       "name": "Heatmap",
       "category": "Effects",
-      "summary": "Turns any clip into a live thermal camera picture.",
-      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that reads the brightness of the clip as temperature and paints it in a thermal camera palette, live and at any size. Nine palettes: White Hot, Black Hot, Ironbow, Rainbow HC, Arctic, Lava, Amber, RGB and Off Red. Contrast steepens the temperature curve, Input Cycle turns the palette round, Keep Black leaves the coldest parts black. Soften blurs the temperature like a cheap sensor, cleanly and without grain; Soften by Luma blurs only the warm parts. The Sensor group adds the look of a real camera: Cell Size, blocky Sensor Noise, Sensor Warp and Sensor Speed. Mix blends back to the clip. Everything scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC Heatmap; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Heatmap.",
+      "summary": "Turns any clip into a live thermal camera picture, or into colour waves that flow with the beat.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that reads the brightness of the clip as temperature and paints it in a thermal camera palette, live and at any size. Ten palettes: White Hot, Black Hot, Ironbow, Rainbow HC, Arctic, Lava, Amber, RGB, Off Red and Waves. Waves runs red, green and blue along their own sine waves: Wave Count sets how many waves fit between cold and hot, Wave Split pulls the three channels apart (a little of it gives the blue and orange chrome look), Wave Level and Wave Depth set brightness and swing, and Clip Color lets the clip's own colours bend the waves. Flow turns any palette on its own, freely or locked to Resolume's BPM with Flow Sync (8 bars down to half a beat); after a change it glides onto the beat instead of jumping. Contrast steepens the temperature curve, Input Cycle turns the palette round, Keep Black leaves the coldest parts black. Soften blurs the temperature like a cheap sensor, cleanly and without grain; Soften by Luma blurs only the warm parts. The Sensor group adds the look of a real camera: Cell Size, blocky Sensor Noise, Sensor Warp and Sensor Speed. Mix blends back to the clip. Everything scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC Heatmap; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Heatmap.",
       "works_with": [
         "resolume"
       ],
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-1.jpg",
           "sha256": "0ab56cb47737afbb2b8bd24ffeb94a0296e9af3c36b230e5338abe81cf6fe469",
           "size": 274235,
           "caption": "Ironbow, the classic thermal camera palette",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-1-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-1-before.jpg",
             "sha256": "5d92acf27a3d0fed2e6d2f02076da1b0dcee6dcf8be8f136044ac91fb22ae72d",
             "size": 223514
           }
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-2.jpg",
           "sha256": "ea3dc614cac0592b90e1d19f25e5c08f2d0a22f204675ac9292d7f9c29df8cfb",
           "size": 347826,
           "caption": "Rainbow HC",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-2-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-2-before.jpg",
             "sha256": "7ba5892514f3b57a6efbaf3214cf89562b9f4f22b48d5b14ae705ddd82926059",
             "size": 201427
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-3.jpg",
+          "sha256": "a56acbe513057b9d883f753f029eab5ba0c414a0eefc030c612067b4061b5248",
+          "size": 664611,
+          "caption": "Waves, a little Wave Split",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-3-before.jpg",
+            "sha256": "2e2406760585cbe16efe50ccf332edfab8c637182ad14d673e571b22bfc99591",
+            "size": 204772
           }
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-16",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-windows.zip",
+              "sha256": "50fa5d024ed6ff10f80dcc68f96e1c971917c1359cc973991425384865c9056d",
+              "size": 481853
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-12",
