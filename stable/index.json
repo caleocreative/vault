@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:29:55Z",
+  "generated": "2026-12-16T20:47:54Z",
   "packages": [
     {
       "id": "ascii",
@@ -807,26 +807,39 @@
       "kind": "ffgl",
       "name": "Refract",
       "category": "Effects",
-      "summary": "Puts the clip behind fluted glass, waves, bubbles or bricks.",
-      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that shows the clip through a glass pane, live and at any size. Five maps shape the glass: Lamellas (fluted glass), Waves, Bubbles, Bricks or your own picture as a map (Custom File, PNG, JPEG, BMP or TGA, 16-bit PNGs keep their fine steps). Displace sets how far the clip moves inside the glass and Angle turns the glass. Dispersion and Spread split the colours where the glass bends most, Frost makes it frosted glass. Light Angle, Diffuse, Specular, Shininess and Edge Focus put light and shade on the glass edges, Mix blends back to the clip. The look is the same in the preview, a 1080p clip and a 4K output, and Frost stays cheap even at full strength. A map file is read in the background, so loading one never makes the output stutter. Successor of CC Glass Refract; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Refract.",
+      "summary": "Puts the clip behind fluted glass, waves, bubbles, bricks or a live layer (blend mode).",
+      "description": "A Resolume effect and a blend mode (FFGL 2.1, Windows and Mac) that show the clip through a glass pane, live and at any size. VJTK - Refract (effect): six maps shape the glass: Lamellas (fluted glass), Waves, Bubbles, Bricks, your own picture (Custom File, PNG, JPEG, BMP or TGA, 16-bit PNGs keep their fine steps) or the clip itself (Clip). Displace sets how far the clip moves inside the glass, Angle turns the glass, Bend bends the clip like a lens instead of shifting it, Jitter shakes it. Dispersion, Spread and Rainbow split the colours where the glass bends most, from three sharp colours to a smooth spectrum. Frost makes it frosted glass, Frost by Map only where the map moves the clip. Light Angle, Diffuse, Specular, Shininess and Edge Focus put light and shade on the glass edges, Mix blends back to the clip. VJTK - RefractMX (blend mode): the layer becomes the glass for everything below it, every frame: smoke, fire, lettering or crumpled foil push, bend, split and frost the picture underneath; Show Layer and Layer Blend put the layer itself on top. The look is the same in the preview, a 1080p clip and a 4K output, and Frost stays cheap even at full strength. A map file is read in the background, so loading one never makes the output stutter. Successor of CC Glass Refract; it has its own ID, so both can stay installed.",
       "works_with": [
         "resolume"
       ],
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.0/refract-1.1.0-1.jpg",
           "sha256": "5cc708145b56e63452ad946058b2156b7af0b24c5e3fb7a99bf66426dd54f347",
           "size": 442008,
           "caption": "Lamellas: fluted glass with colour fringes",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-1-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.0/refract-1.1.0-1-before.jpg",
             "sha256": "7fafcb4425ab840a13b3ae4a863a324a6d6b7f8aa4735e7e5a7ab38b17da46d5",
             "size": 221526
           }
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-16",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.0/refract-1.1.0-windows.zip",
+              "sha256": "cb2aba46280a18f60973823a869ba2d352dd3d540773343633139bbf1e007848",
+              "size": 1073519
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 12
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-12",
