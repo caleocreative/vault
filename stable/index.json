@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T19:22:52Z",
+  "generated": "2026-12-16T19:23:07Z",
   "packages": [
     {
       "id": "ascii",
@@ -431,6 +431,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-windows.zip",
               "sha256": "50fa5d024ed6ff10f80dcc68f96e1c971917c1359cc973991425384865c9056d",
               "size": 481853
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.0/heatmap-1.1.0-macos.zip",
+              "sha256": "709d78a6594d183c5b1b3acc0d8fe62442bc15ac4087d211849f25326ef6c12b",
+              "size": 145939
             }
           }
         },
