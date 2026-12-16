@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:21:31Z",
+  "generated": "2026-12-16T20:26:50Z",
   "packages": [
     {
       "id": "ascii",
@@ -379,6 +379,45 @@
           },
           "digest": "sha256:7d4df884702399a0b621102f2171d9335e61f8381dee77e45600bcb54b6da0ed",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "flashbang",
+      "kind": "ffgl",
+      "name": "Flashbang",
+      "category": "Effects",
+      "summary": "Strobe, flash and a solid colour (or blackout) in one effect, made for buttons, MIDI and DMX.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) with the three things you hit live. Hold Strobe and the clip flashes in Strobe Color, from 0.5 to 30 times a second or locked to Resolume's tempo (1/32 up to a whole bar); Strobe Latch keeps it going without holding the button. Between the flashes you see Gap Color, see-through at first, so the clip shows; make it black and the clip blinks on black. Flash fires one hit in Flash Color that fades out by itself in Flash Fade. Hold Solid and a colour covers the clip, black at first, so it is a blackout with its own fade in and fade out; Solid Latch keeps it on. Solid is at the bottom, the strobe over it, the flash on top. The strobe decides every frame on its own: each cycle gets at least one lit frame, two flashes always have a dark frame between them, and a press shows on the very next frame. Letting go ends it on the next frame, and a flash never stays on. With nothing pressed the clip goes through bit for bit. Map any control to MIDI, DMX or OSC like any other parameter. In Resolume it is called VJTK - Flashbang.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-1.jpg",
+          "sha256": "8c37d6c566a737de6f22d17fb2212ab1f50f39729c718b5770c0052d342e1553",
+          "size": 210978,
+          "caption": "Strobe held at 10 a second, 24 frames in a row at 60 fps: each row is one cycle, three lit and three clip"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-2.jpg",
+          "sha256": "e7510959365890c8f42b4b84c8c94e99f36557ce358bd0076c41df6c810b4206",
+          "size": 170716,
+          "caption": "Top row a flash fading out, then Solid fading to black and back, a tenth of a second per picture"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-16",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-windows.zip",
+              "sha256": "87b951e4f760317d7def5021d80ad0400bed8dd8ad588d64c7bede0fbe5e7279",
+              "size": 498059
+            }
+          }
         }
       ]
     },
