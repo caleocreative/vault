@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T21:13:10Z",
+  "generated": "2026-12-16T21:26:23Z",
   "packages": [
     {
       "id": "ascii",
@@ -1240,22 +1240,22 @@
     }
   ],
   "launcher": {
-    "version": "1.0.1",
-    "notes": "",
+    "version": "1.0.5",
+    "notes": "Installs the Resolume presets that come with a plug-in, and the files they use, together with the plug-in.\nAfter Effects panels like Bridge install from the Vault.\nStage Previz draws its screens natively with Qt Quick 3D.\nMany fixes across the launcher and the tools.",
     "download": {
-      "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.1/VJ-Toolkit-1.0.1-macos-arm64.dmg",
-      "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.1/VJ-Toolkit-1.0.1-windows-x64-setup.exe"
+      "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.5/VJ-Toolkit-1.0.5-macos-arm64.dmg",
+      "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.5/VJ-Toolkit-1.0.5-windows-x64-setup.exe"
     },
     "files": {
       "macos": {
-        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.1/VJ-Toolkit-1.0.1-macos-arm64.zip",
-        "sha256": "4fa93e9ed5253af0adc3dcacc28861f8f8292a4bc94fa2656fb29b500953b85e",
-        "size": 221662312
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.5/VJ-Toolkit-1.0.5-macos-arm64.zip",
+        "sha256": "520088f712f396c86aee7ff210439c8f84c8c5dbbff6e422a54ab574277ac008",
+        "size": 227192567
       },
       "windows": {
-        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.1/VJ-Toolkit-1.0.1-windows-x64-setup.exe",
-        "sha256": "c61770fc3e0afe1ac67136ba6331d9b8e748b76cb59f078c85738a2b12c36580",
-        "size": 178047568
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.5/VJ-Toolkit-1.0.5-windows-x64-setup.exe",
+        "sha256": "5126b183b2addd653c5c5cbabe4a85f5b668ea44e2bc825bb75404b41509e6e7",
+        "size": 183845981
       }
     }
   }
