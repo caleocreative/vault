@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T19:23:07Z",
+  "generated": "2026-12-16T20:20:29Z",
   "packages": [
     {
       "id": "ascii",
@@ -568,37 +568,59 @@
       "kind": "ffgl",
       "name": "PixelSort",
       "category": "Effects",
-      "summary": "Melts any clip into long sorted pixel streaks, live.",
-      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) for the classic pixel sorting look. Along any angle, the runs of pixels whose brightness (or hue, saturation, red, green, blue) lies between two thresholds are truly sorted on the graphics card, however long they are, every frame. Affect sorts what is inside or outside the thresholds, Sort By picks the value the pixels are ordered by, Order runs dark to bright, bright to dark or mirrored. Stretch pulls the streaks further, Smooth calms them, Pop adds colour and contrast, Pixel Size and Blocks give a chunky pixel-art grid, Gradient and Matte show the streaks as ramps or as a mask. Grow, Cycle, Feather and Noise make the streaks move. Sizes scale with the picture, so preview, 1080p and 4K look the same. Successor of CC Pixel Sort; it has its own ID, so both can stay installed. In Resolume it is called VJTK - PixelSort.",
+      "summary": "Melts any clip into long sorted pixel streaks, live, with its own glitch.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) for the classic pixel sorting look. Along any angle, the runs of pixels whose brightness (or hue, saturation, red, green, blue) lies between two thresholds are truly sorted on the graphics card, however long they are, every frame. Sweep slides both thresholds at once, from the dark parts to the bright ones. Affect sorts what is inside or outside the thresholds, Sort By picks the value the pixels are ordered by, Order runs dark to bright, bright to dark or mirrored, Shuffle stirs the order with moving noise. Stretch pulls the streaks further, Light Stretch lets bright streaks run longer than dark ones (or the other way round), Smooth calms them, Pop adds colour and contrast, Pixel Size and Blocks give a chunky pixel-art grid, Strip Width makes the lines thicker, Gradient and Matte show the streaks as ramps or as a mask. Grow, Cycle, Feather and Noise make the streaks move. The Glitch group works on its own, with or without sorting: blocks of the picture jump sideways, their colour channels split and their hue turns, as often as Glitch Rate says. Detail sorts at half or a quarter of the size when a big output needs the time. Sizes scale with the picture, so preview, 1080p and 4K look the same. Compositions made with 1.0 look exactly as before. Successor of CC Pixel Sort; it has its own ID, so both can stay installed. In Resolume it is called VJTK - PixelSort.",
       "works_with": [
         "resolume"
       ],
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-1.jpg",
           "sha256": "2e2db22ae6bb89bf396052c1e52266ca45b816930773e64eb7d713c895177f3e",
           "size": 260994,
           "caption": "Sideways, everything but the darkest and brightest parts sorted, a little Stretch",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-1-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-1-before.jpg",
             "sha256": "c77405f1870cd7edd123840e2af23264553d04d9afe08bb35c990d57ed952375",
             "size": 210585
           }
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-2.jpg",
           "sha256": "802f10a0760925df6079fcafec2fead8901116e8015a63045fb7de6ea5cb2ba2",
           "size": 172314,
           "caption": "Downwards with Noise, the streaks break at moving places",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-2-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-2-before.jpg",
             "sha256": "81d85a5ba4448018284b8b69588f1c400e0afddeb35369282a096666030e3696",
             "size": 213002
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-3.jpg",
+          "sha256": "99e16f50201db08f49ec27e22f4d90c823a571b6a5e73e0a676132615c476fc3",
+          "size": 413672,
+          "caption": "To the left, bright streaks longer (Light Stretch), a little Shuffle and Glitch",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-3-before.jpg",
+            "sha256": "2fe212c1c1f1be9fb3dbf751ab65a5a48a19c29954865cf74bc5fec8b97638f2",
+            "size": 196661
           }
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-16",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-windows.zip",
+              "sha256": "807f72bd4d4d143a4b60b7af56f978d7c731ce671df2f235887a347a95c51e9a",
+              "size": 504203
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-12",
