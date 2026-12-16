@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:49:42Z",
+  "generated": "2026-12-16T20:49:57Z",
   "packages": [
     {
       "id": "ascii",
@@ -776,6 +776,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-windows.zip",
               "sha256": "f8f0ea0667dabadda4cea1ae4a8d8b333cc1241987a29f1ed5fc40ea065d9878",
               "size": 491140
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-macos.zip",
+              "sha256": "090f658431f03a9a7d94467375311a50f391dab9e068ea097e335e6bae2227cc",
+              "size": 157234
             }
           },
           "min_launcher": "1.0.4",
