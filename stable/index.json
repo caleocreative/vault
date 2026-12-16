@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:54:32Z",
+  "generated": "2026-12-16T20:56:10Z",
   "packages": [
     {
       "id": "ascii",
@@ -204,6 +204,81 @@
               "size": 691657
             }
           }
+        }
+      ]
+    },
+    {
+      "id": "benday",
+      "kind": "ffgl",
+      "name": "Benday",
+      "category": "Sources",
+      "summary": "Moving halftone dots: a source that draws its own pattern and an effect that turns any clip into dots.",
+      "description": "Two Resolume plug-ins (FFGL 2.1, Windows and Mac) in one package. VJTK - Benday is a source: a grid of dots whose size follows a slowly moving field, like a printed halftone picture that breathes. VJTK - Benday FX is an effect and does the same with the clip: bright parts make big dots, dark parts small ones, Clip Color takes the colours from the clip. Seven shapes: Dot, Ring, Square, Diamond, Hexagon, Cross and Line. Grid sets the cell size, Angle turns the grid, Stagger shifts every second row, Cutoff hides the smallest dots. Draw them solid or as outlines, with or without glow. Two colours spread over the dots by Patches, Size, Field, Across, Down or Center, and Color Flow moves them along; Glow Color and Background have their own pickers, a transparent background works too. Five fields move the dots: Waves, Cloud, Grain, Blobs and Ripples, with Scale, Detail, Morph and Drift. Bands cut the field into contour steps that can flow. Pulse makes the dots jump on the beat of Resolume's clock or with the audio. Everything scales with the picture, so preview, 1080p and 4K look the same, and the movement never jumps, also after hours. In Resolume they are called VJTK - Benday (Sources) and VJTK - Benday FX (Effects).",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-1.jpg",
+          "sha256": "795354acb2f2214ee947898242639f39fff9b487cc324e0482cf41022c323dc3",
+          "size": 446634,
+          "caption": "The source out of the box: dots on a moving cloud, yellow and orange in patches"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-2.jpg",
+          "sha256": "75e694c1f7c86dd8f3f3d9b37b21b35043e03487e94b2b4b3eba37dfd64491cb",
+          "size": 391623,
+          "caption": "Waves with squares as outlines and glow"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-3.jpg",
+          "sha256": "4d9d9c3f7708c37fcd71c6f86cde7887c3e3dcb8a7ab8e6062cad5ed19c77707",
+          "size": 464493,
+          "caption": "Blobs with hexagons in a staggered grid"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-4.jpg",
+          "sha256": "f41e3431b36efa62c781d5ae976f2f512a14368af9a1d817e91b208c518ecf7b",
+          "size": 632792,
+          "caption": "Ripples cut into bands, drawn as rings"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-5.jpg",
+          "sha256": "1fd44bd60893de484103e6a903e588f33ff72ca637a2fb3b36765625dd54743e",
+          "size": 552789,
+          "caption": "The effect on a clip: bright parts make big dots",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-5-before.jpg",
+            "sha256": "f2ea66ada7721498d94e9a99a783ea44dbee658222f78979f5b51d3fcfed3b5b",
+            "size": 183695
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-6.jpg",
+          "sha256": "9c4c29f953c2252dd14eeb11275b4e43e8780d46377c3a354743ed8453ac809d",
+          "size": 280913,
+          "caption": "Clip Color: the dots take the colours of the clip",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-6-before.jpg",
+            "sha256": "14ddc6e687a7d9d837f75fbee85e3f06142f1d0dfc0db88e766ce033e01711b8",
+            "size": 171322
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-16",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-windows.zip",
+              "sha256": "39f098b73ae67a961076fa7d6257f24757371111671732c102c02dd86cc366fb",
+              "size": 994995
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 20
         }
       ]
     },
