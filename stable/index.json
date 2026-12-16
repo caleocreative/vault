@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:50:57Z",
+  "generated": "2026-12-16T20:51:13Z",
   "packages": [
     {
       "id": "ascii",
@@ -92,6 +92,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.1/ascii-1.1.1-windows.zip",
               "sha256": "cf95a8da095e1b790aaa8cd096c77aea2397cbf3b24a493c19cb489115e69884",
               "size": 638729
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.1/ascii-1.1.1-macos.zip",
+              "sha256": "0783a1aae83135c7386f81e85846857209a9eaeeb58da7eb95b446d51d27b72a",
+              "size": 359877
             }
           },
           "notes": "- 18 Resolume presets: every glyph set and every Combo pattern, and a few special looks. After a restart they are in Resolume's preset list of VJTK - ASCII.\n- The tile pictures for the preset Toy Bricks come along, into Documents/VJ Toolkit/ASCII Tiles.\n- The plug-in itself is the same as in 1.1.0.",
