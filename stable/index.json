@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:48:35Z",
+  "generated": "2026-12-16T20:48:52Z",
   "packages": [
     {
       "id": "ascii",
@@ -734,53 +734,40 @@
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-1.jpg",
           "sha256": "2e2db22ae6bb89bf396052c1e52266ca45b816930773e64eb7d713c895177f3e",
           "size": 260994,
           "caption": "Sideways, everything but the darkest and brightest parts sorted, a little Stretch",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-1-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-1-before.jpg",
             "sha256": "c77405f1870cd7edd123840e2af23264553d04d9afe08bb35c990d57ed952375",
             "size": 210585
           }
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-2.jpg",
           "sha256": "802f10a0760925df6079fcafec2fead8901116e8015a63045fb7de6ea5cb2ba2",
           "size": 172314,
           "caption": "Downwards with Noise, the streaks break at moving places",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-2-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-2-before.jpg",
             "sha256": "81d85a5ba4448018284b8b69588f1c400e0afddeb35369282a096666030e3696",
             "size": 213002
           }
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-3.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-3.jpg",
           "sha256": "99e16f50201db08f49ec27e22f4d90c823a571b6a5e73e0a676132615c476fc3",
           "size": 413672,
           "caption": "To the left, bright streaks longer (Light Stretch), a little Shuffle and Glitch",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-3-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.0/pixelsort-1.1.0-3-before.jpg",
             "sha256": "2fe212c1c1f1be9fb3dbf751ab65a5a48a19c29954865cf74bc5fec8b97638f2",
             "size": 196661
           }
         }
       ],
       "versions": [
-        {
-          "version": "1.1.1",
-          "released": "2026-12-16",
-          "files": {
-            "windows": {
-              "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.1.1/pixelsort-1.1.1-windows.zip",
-              "sha256": "f8f0ea0667dabadda4cea1ae4a8d8b333cc1241987a29f1ed5fc40ea065d9878",
-              "size": 491140
-            }
-          },
-          "min_launcher": "1.0.4",
-          "presets": 5
-        },
         {
           "version": "1.1.0",
           "released": "2026-12-16",
@@ -900,6 +887,73 @@
           },
           "digest": "sha256:31902fbf1858f45c050cd70951292788f02522687e10a219e3ccd043dfab706e",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "shred",
+      "kind": "ffgl",
+      "name": "Shred",
+      "category": "Effects",
+      "summary": "Tears the clip into streaks and fine threads, down and across, in blocks of changing sizes.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that shreds the clip, live and at any size. Two copies of the clip are squashed into bands: Down makes streaks that run down the picture, Across makes streaks that run sideways. Each copy has its own Stretch (how long the bands are), Smear (how far they run out), Shift (moves the clip through the bands and wraps round), Hue (turns the colour of its streaks) and Glow. Combine takes Down from Across, Across from Down or their difference, Punch makes that up to five times as strong, Keep Clip leaves the clip underneath. Threads gives every column and row its own brightness and its own start, which draws many fine lines along the streaks; Thread Width makes them one to sixteen pixels wide. Patches cut the picture into squares with bands of their own length: Patch Size, Patch Spread (how different the patches are) and Patch Change (how often they change). Blocks turns the soft streaks into hard blocks. Fine Lines and Bold Lines draw outlines on top, Luma Mask shreds only the bright or only the dark parts, Mix blends back to the clip. All sizes are measured in picture heights, so the preview, a 1080p clip and a 4K output look the same. In Resolume it is called VJTK - Shred.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/shred-1.0.0/shred-1.0.0-1.jpg",
+          "sha256": "5ed173e751066b856d798f834169c5affa6adce0ce07cf29bd84cc5c3340c90a",
+          "size": 1130670,
+          "caption": "Streaks and fine threads, down and across",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/shred-1.0.0/shred-1.0.0-1-before.jpg",
+            "sha256": "ef83ebc243e713893724de952fdfcda73649faa3749c344f5471d5a58920356a",
+            "size": 209132
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/shred-1.0.0/shred-1.0.0-2.jpg",
+          "sha256": "b2b5033fb83d768c55b26d7915ae9c6b83b73c7248545d2418b7cbd03180423e",
+          "size": 1247955,
+          "caption": "Hard blocks in patches of different sizes",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/shred-1.0.0/shred-1.0.0-2-before.jpg",
+            "sha256": "2e2406760585cbe16efe50ccf332edfab8c637182ad14d673e571b22bfc99591",
+            "size": 204772
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/shred-1.0.0/shred-1.0.0-3.jpg",
+          "sha256": "2dedcca04ba25c7a8828ff0f0839cacc732044bbb463ed78d721fc87d7fe57d3",
+          "size": 1493825,
+          "caption": "Only the torn part, its colours turned",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/shred-1.0.0/shred-1.0.0-3-before.jpg",
+            "sha256": "66d60795c4062227cb854d993e657ff9c56a94f80661e5ab4067c3f706ece37a",
+            "size": 189411
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-16",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/shred-1.0.0/shred-1.0.0-macos.zip",
+              "sha256": "b784f794c18a6486219a60a5d8ce87e7bf8364188250158b6060a1e1524c5f8a",
+              "size": 164361
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/shred-1.0.0/shred-1.0.0-windows.zip",
+              "sha256": "2a29fea0984daf02707e55e846c0d71665d162ad2625e690c025081839e4aa93",
+              "size": 515851
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 10
         }
       ]
     },
