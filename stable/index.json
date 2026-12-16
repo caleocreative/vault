@@ -2,44 +2,104 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-16T20:20:29Z",
+  "generated": "2026-12-16T20:21:31Z",
   "packages": [
     {
       "id": "ascii",
       "kind": "ffgl",
       "name": "ASCII",
       "category": "Effects",
-      "summary": "Turns any clip into live ASCII art.",
-      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that draws the clip as characters in a grid, live and at any size. Four glyph sets: Classic ASCII (from . to @ as the picture gets brighter), Binary (0 and 1), Blocks and Dots. Characters in the clip's own colour or in one tint, on an optional dim background. Glyph Jitter lets single characters flicker on their own beat, Edge Boost makes outlines denser, Cell Size and Cell Aspect set the grid, Mix blends back to the clip. The grid scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC ASCII; it has its own ID, so both can stay installed. In Resolume it is called VJTK - ASCII.",
+      "summary": "Turns any clip into live ASCII art, your own text, a tile picture or all of them mixed.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that draws the clip as characters in a grid, live and at any size. Glyph sets: Classic ASCII (from . to @ as the picture gets brighter), Binary, Blocks, Dots, Own Text (type any text: sorted by ink, as written, or running through the cells), Tile Image (cut any picture into tiles: icons, bricks, a character sheet) and Combo, which mixes all of them cell by cell: at random, in patches, rows or columns, or by brightness, with a share for each set and cells that change their set on their own beat. Two fonts: the Dot Matrix look and the smooth DM Mono, with Weight, Bold Steps and Softness. Characters can shrink with the brightness, turn, sit in a brick layout or grow to double size where the picture is bright or dark. Colours from the clip, one tint, a two-colour gradient or the tiles' own colours; the clip can show behind the characters or be cut out around them. Glyph Jitter and Scatter make characters flicker or mix, Edge Boost and Soften shape what each cell sees. The grid scales with the picture, so preview, a 1080p clip and a 4K output look the same. Compositions made with 1.0.0 look as before. Successor of CC ASCII; it has its own ID, so both can stay installed. In Resolume it is called VJTK - ASCII.",
       "works_with": [
         "resolume"
       ],
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-1.jpg",
           "sha256": "7ab221f2714fe976cea5bb53f232029b986a5f50ead392aede5f20ee12fd70f2",
           "size": 539730,
           "caption": "Classic ASCII in the clip's own colours",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-1-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-1-before.jpg",
             "sha256": "361b4e7940278fbe3063f68d3613000d4cb36c5686ceec255ae3872a1dad011f",
             "size": 175912
           }
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-2.jpg",
           "sha256": "12ed07c45e84e2c4fb3e9358d920bceeee47993afa4711c66caa5bc0f2adebf3",
           "size": 474311,
           "caption": "Mono Tint in VJ Toolkit yellow, smaller cells",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-2-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-2-before.jpg",
             "sha256": "807aca39dfc9f0ac1807a7228c4c5735b40218a605f5441854ab4fa3013a98ab",
             "size": 204231
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-3.jpg",
+          "sha256": "2f3f029d5db29f7658bd8e3f051786ca0380ac0fc410f97b1f428b431ca2033a",
+          "size": 471760,
+          "caption": "Own Text in DM Mono, Gradient colours, Big Cells where it is bright",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-3-before.jpg",
+            "sha256": "7d920a803ec0436a8bd5e4acebb69d75b814c17405f21718a85f0f61be840c2f",
+            "size": 200773
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-4.jpg",
+          "sha256": "bef5ae618d49847079b1da1257c64ef77209b12e526ab36701fbfd8c3dcdd365",
+          "size": 482595,
+          "caption": "Tile Image: toy bricks in a brick layout, in the tiles' own colours",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-4-before.jpg",
+            "sha256": "f2ea66ada7721498d94e9a99a783ea44dbee658222f78979f5b51d3fcfed3b5b",
+            "size": 183695
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-5.jpg",
+          "sha256": "75a114fe2f4f8a7924cbc75c5784e900ee07a0a0b155ac2de06b35f9ad602b97",
+          "size": 507250,
+          "caption": "Own Text running through the cells, dark parts cut off",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-5-before.jpg",
+            "sha256": "92728075c83ee31fc0f2edd0006961b05b353385c0acc70585cea7a2f5a8d797",
+            "size": 204031
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-6.jpg",
+          "sha256": "2632891661fba9d681fc911023f5845ede02a6578ec15ceb56beee3d810939d7",
+          "size": 425015,
+          "caption": "Combo: ASCII, Binary, Blocks, Dots and Own Text mixed cell by cell, Big Cells where it is bright",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-6-before.jpg",
+            "sha256": "2fe212c1c1f1be9fb3dbf751ab65a5a48a19c29954865cf74bc5fec8b97638f2",
+            "size": 196661
           }
         }
       ],
       "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-16",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-macos.zip",
+              "sha256": "e412d158315984c52ae5b82494d92d036adde8b604f1d4f102b3af5f48098284",
+              "size": 332800
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.1.0/ascii-1.1.0-windows.zip",
+              "sha256": "c01b3ec25e625b41682b49f7156f2c9011476ee37b238991cb9e36c951982888",
+              "size": 633684
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-12",
