@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-17T20:18:43Z",
+  "generated": "2026-12-17T20:19:25Z",
   "packages": [
     {
       "id": "ascii",
@@ -1206,19 +1206,30 @@
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.1/sliders-1.0.1-1.jpg",
           "sha256": "d51b81536feecc3bda2beb8ed1e7b429c5c53c6d89231bf45d01d7a34f59d2e6",
           "size": 70137,
-          "caption": "The ten sliders in Resolume, from 0 to 1, each starts in the middle"
+          "caption": "The ten sliders, drawn like Resolume shows them, from 0 to 1, each starts in the middle"
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.1/sliders-1.0.1-2.jpg",
           "sha256": "da0535257cfaf247150e1829c5cf6af071b6ae7e76015b49714af9611e5c352e",
           "size": 53757,
           "caption": "A slider sent over OSC sets the cue offset in LTC Cues"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "released": "2026-12-17",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.1/sliders-1.0.1-windows.zip",
+              "sha256": "ba322f2d8e348fdb775b4d30b952ee0ba5a7c281a9f655a2d5c3a051608a9cd0",
+              "size": 547681
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-04",
