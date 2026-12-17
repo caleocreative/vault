@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-17T20:19:50Z",
+  "generated": "2026-12-17T20:20:36Z",
   "packages": [
     {
       "id": "ascii",
@@ -169,26 +169,42 @@
       "name": "b2b2b2b2b",
       "category": "Sources",
       "summary": "Load up to five pictures into one clip, each one placed, sized, turned and faded on its own.",
-      "description": "A Resolume source (FFGL 2.1, Windows and Mac) with five picture slots, for the logos of a back to back set or anything else that belongs side by side. Each slot takes a PNG, JPEG, BMP or TGA and has its own Position X and Y (0 is the left or bottom edge, 1 the right or top edge), Size (1 is as large as the picture fits into the composition), Rotation and Opacity. Out of the box the five sit side by side without touching. Each picture can also go into a slice of the Advanced Output: pick it in the Slice list (read from Resolume like in Letrix), the picture sits in the middle of the slice as large as fits, turns with a turned slice, and is cut at the slice's edges when you make it larger. Pictures are read in the background and appear when they are ready, the previous one stays until then, so the output never stutters, also with very large files. Transparent PNGs keep clean edges. Everything is saved with the composition; a missing file shows next to its slot. Successor of CC Back2Back with three slots; it has its own ID, so both can stay installed. In Resolume it is called VJTK - b2b2b2b2b and sits under Sources.",
+      "description": "A Resolume source (FFGL 2.1, Windows and Mac) with five picture slots, for the logos of a back to back set or anything else that belongs side by side. Each slot takes a PNG, JPEG, BMP or TGA and has its own Position X and Y (0 is the left or bottom edge, 1 the right or top edge), Size (1 is as large as the picture fits into the composition), Rotation and Opacity. Out of the box the five sit side by side without touching. Each picture can also go into a slice of the Advanced Output: pick it in the Slice list (read from Resolume like in Letrix), the picture sits in the middle of the slice as large as fits, turns with a turned slice, and is cut at the slice's edges when you make it larger. Pictures are read in the background and appear when they are ready, the previous one stays until then, so the output never stutters, also with very large files. Transparent PNGs keep clean edges. Everything is saved with the composition; a missing file shows next to its slot and appears by itself once it is there again. Successor of CC Back2Back with three slots; it has its own ID, so both can stay installed. In Resolume it is called VJTK - b2b2b2b2b and sits under Sources.",
       "works_with": [
         "resolume"
       ],
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.0/b2b2b2b2b-1.1.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.1/b2b2b2b2b-1.1.1-1.jpg",
           "sha256": "60df4530570313605d34e1b0f4daa585f18f14fed6c4b0b48ca31b2bce8c989a",
           "size": 85769,
           "caption": "Five pictures side by side: the logos of a b2b set, each in its own slot"
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.0/b2b2b2b2b-1.1.0-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.1/b2b2b2b2b-1.1.1-2.jpg",
           "sha256": "5a4d056f8c44ef09412b7056539761cf25700b8705040d54ff1ec4e1472a6e40",
           "size": 115255,
           "caption": "Every picture placed, sized, turned and faded on its own"
         }
       ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "released": "2026-12-17",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.1/b2b2b2b2b-1.1.1-macos.zip",
+              "sha256": "bcc2703ae1c589e68f88c6b8914d205722c893b18ae5462299da0f9d6690f8e8",
+              "size": 355131
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.1.1/b2b2b2b2b-1.1.1-windows.zip",
+              "sha256": "143f6293a7a24fad5197e6a5bd8088c8584a6382e4d94d767495fcb44a35c4ef",
+              "size": 710614
+            }
+          }
+        },
         {
           "version": "1.1.0",
           "released": "2026-12-12",
