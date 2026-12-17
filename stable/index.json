@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-17T18:26:37Z",
+  "generated": "2026-12-17T18:26:57Z",
   "packages": [
     {
       "id": "ascii",
@@ -275,6 +275,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.1/benday-1.0.1-windows.zip",
               "sha256": "521c837555aa9199a3bceaabf09086ae3f363dac6b00c86740261ca2def9e420",
               "size": 1146297
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.1/benday-1.0.1-macos.zip",
+              "sha256": "7df1c4dc0a11ee21bd38b53b15a8e2283d0cf18f0f7dd82c64d9bcbc15ab42a6",
+              "size": 337825
             }
           },
           "min_launcher": "1.0.4",
