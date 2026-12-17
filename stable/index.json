@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-17T20:20:36Z",
+  "generated": "2026-12-17T20:25:36Z",
   "packages": [
     {
       "id": "ascii",
@@ -1074,6 +1074,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.1/refract-1.1.1-windows.zip",
               "sha256": "19e77e734dbb78b5ce1de0691df952a983c0720ee8ef29aef1728fed11ab8239",
               "size": 1238584
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.1/refract-1.1.1-macos.zip",
+              "sha256": "471a769b46e39644d252e7b1405263bca0830ce243cf0357cd46a34ebe4f74b7",
+              "size": 427909
             }
           },
           "min_launcher": "1.0.4",
