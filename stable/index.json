@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-17T20:52:05Z",
+  "generated": "2026-12-17T20:52:24Z",
   "packages": [
     {
       "id": "ascii",
@@ -455,6 +455,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.1.1/copycat-1.1.1-windows.zip",
               "sha256": "fe44fc089290ae3acd9e715a0d84a148441e0d9dfab9e51002dfb8e59cdbf712",
               "size": 757098
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.1.1/copycat-1.1.1-macos.zip",
+              "sha256": "d53b5e3ea40ad122640ff79b8b6f1248cca471928cd557ebd5817ef133002f86",
+              "size": 307425
             }
           },
           "min_launcher": "1.0.4",
