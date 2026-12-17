@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-17T18:26:57Z",
+  "generated": "2026-12-17T18:56:59Z",
   "packages": [
     {
       "id": "ascii",
@@ -577,26 +577,42 @@
       "name": "Flashbang",
       "category": "Effects",
       "summary": "Strobe, flash and a solid colour (or blackout) in one effect, made for buttons, MIDI and DMX.",
-      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) with the three things you hit live. Hold Strobe and the clip flashes in Strobe Color, from 0.5 to 30 times a second or locked to Resolume's tempo (1/32 up to a whole bar); Strobe Latch keeps it going without holding the button. Between the flashes you see Gap Color, see-through at first, so the clip shows; make it black and the clip blinks on black. Flash fires one hit in Flash Color that fades out by itself in Flash Fade. Hold Solid and a colour covers the clip, black at first, so it is a blackout with its own fade in and fade out; Solid Latch keeps it on. Solid is at the bottom, the strobe over it, the flash on top. The strobe decides every frame on its own: each cycle gets at least one lit frame, two flashes always have a dark frame between them, and a press shows on the very next frame. Letting go ends it on the next frame, and a flash never stays on. With nothing pressed the clip goes through bit for bit. Map any control to MIDI, DMX or OSC like any other parameter. In Resolume it is called VJTK - Flashbang.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) with the three things you hit live. Hold Strobe and the clip flashes in Strobe Color, from 0.5 to 30 times a second or locked to Resolume's tempo (1/32 up to a whole bar); Strobe Latch keeps it going without holding the button. Between the flashes you see Gap Color, see-through at first, so the clip shows; make it black and it blinks white on black. Flash fires one hit in Flash Color that fades out by itself in Flash Fade. Hold Solid and a colour covers the clip, black at first, so it is a blackout with its own fade in and fade out; Solid Latch keeps it on. Solid is at the bottom, the strobe over it, the flash on top. The strobe decides every frame on its own: each cycle gets at least one lit frame, two flashes always have a dark frame between them, and a press shows on the very next frame. Letting go ends it on the next frame, and a flash never stays on. With nothing pressed the clip goes through bit for bit. Map any control to MIDI, DMX or OSC like any other parameter. In Resolume it is called VJTK - Flashbang.",
       "works_with": [
         "resolume"
       ],
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.2/flashbang-1.0.2-1.jpg",
           "sha256": "8c37d6c566a737de6f22d17fb2212ab1f50f39729c718b5770c0052d342e1553",
           "size": 210978,
-          "caption": "Strobe held at 10 a second, 24 frames in a row at 60 fps: each row is one cycle, three lit and three clip"
+          "caption": "Strobe held at 10 a second, white at Level 0.85, 24 frames at 60 fps: each row one cycle, three lit and three clip"
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.2/flashbang-1.0.2-2.jpg",
           "sha256": "e7510959365890c8f42b4b84c8c94e99f36557ce358bd0076c41df6c810b4206",
           "size": 170716,
           "caption": "Top row a flash fading out, then Solid fading to black and back, a tenth of a second per picture"
         }
       ],
       "versions": [
+        {
+          "version": "1.0.2",
+          "released": "2026-12-17",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.2/flashbang-1.0.2-windows.zip",
+              "sha256": "cd9aff4c2cde066fa1847148a0c21891d4015ec6f2b9984104cdedd1658ba615",
+              "size": 499409
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.2/flashbang-1.0.2-macos.zip",
+              "sha256": "1bd05274cbeed5e8ff82ff819703ab49f9c1db42a08ad9a0e85c07274c9eacac",
+              "size": 139734
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-16",
