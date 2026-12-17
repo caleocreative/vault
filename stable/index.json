@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-17T18:56:59Z",
+  "generated": "2026-12-17T20:18:43Z",
   "packages": [
     {
       "id": "ascii",
@@ -1038,18 +1038,31 @@
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.0/refract-1.1.0-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.1/refract-1.1.1-1.jpg",
           "sha256": "5cc708145b56e63452ad946058b2156b7af0b24c5e3fb7a99bf66426dd54f347",
           "size": 442008,
           "caption": "Lamellas: fluted glass with colour fringes",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.0/refract-1.1.0-1-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.1/refract-1.1.1-1-before.jpg",
             "sha256": "7fafcb4425ab840a13b3ae4a863a324a6d6b7f8aa4735e7e5a7ab38b17da46d5",
             "size": 221526
           }
         }
       ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "released": "2026-12-17",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/refract-1.1.1/refract-1.1.1-windows.zip",
+              "sha256": "19e77e734dbb78b5ce1de0691df952a983c0720ee8ef29aef1728fed11ab8239",
+              "size": 1238584
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 12
+        },
         {
           "version": "1.1.0",
           "released": "2026-12-16",
