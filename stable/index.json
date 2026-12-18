@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-18T15:53:03Z",
+  "generated": "2026-12-18T15:53:18Z",
   "packages": [
     {
       "id": "ascii",
@@ -924,6 +924,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/letrix-2.3.2/letrix-2.3.2-windows.zip",
               "sha256": "bb14f7b5946488cae27d129ce7284b0356fe9b58a7dbff89ad1e5eaa96de1714",
               "size": 929252
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/letrix-2.3.2/letrix-2.3.2-macos.zip",
+              "sha256": "d75bfa16ef0acaea5ddb0881e496b68067f31bc7d1445b560ff06c933034921c",
+              "size": 648531
             }
           },
           "min_launcher": "1.0.4",
