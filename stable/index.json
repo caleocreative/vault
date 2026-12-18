@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-18T15:47:27Z",
+  "generated": "2026-12-18T15:47:42Z",
   "packages": [
     {
       "id": "ascii",
@@ -709,6 +709,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.2/glitch-1.0.2-windows.zip",
               "sha256": "588fc581ed23ad3e7083f443c682871be3025b72a10974756f15871cbd681973",
               "size": 562602
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.2/glitch-1.0.2-macos.zip",
+              "sha256": "5d59676b2c226421a996a0e1bbc6727625a8aabb04e2a79fe44b5686da43c572",
+              "size": 151574
             }
           },
           "min_launcher": "1.0.4",
