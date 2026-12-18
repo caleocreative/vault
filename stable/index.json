@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-17T20:54:20Z",
+  "generated": "2026-12-18T15:47:27Z",
   "packages": [
     {
       "id": "ascii",
@@ -678,29 +678,42 @@
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.1/glitch-1.0.1-1.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.2/glitch-1.0.2-1.jpg",
           "sha256": "7198497d750595764dd27748e9424825699fc8760c0ef24b822606328e3cb7d9",
           "size": 307025,
           "caption": "Blocks only, without the tiles",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.1/glitch-1.0.1-1-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.2/glitch-1.0.2-1-before.jpg",
             "sha256": "26627899036d3e444c51fbfdedd52eb76ab1235512f610f8fea6500c676e3159",
             "size": 206371
           }
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.1/glitch-1.0.1-2.jpg",
+          "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.2/glitch-1.0.2-2.jpg",
           "sha256": "10eab74c9487bbdd47b6daf345cf1f45777c5b6a2fa37f231ae882294b1d9f22",
           "size": 265560,
-          "caption": "Four large tiles with blocks",
+          "caption": "Large tiles, 4 across, with blocks",
           "before": {
-            "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.1/glitch-1.0.1-2-before.jpg",
+            "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.2/glitch-1.0.2-2-before.jpg",
             "sha256": "32a3bb07bd0cc2901760d23bda873539c93514416a848056b37f5ee84e1a7982",
             "size": 179174
           }
         }
       ],
       "versions": [
+        {
+          "version": "1.0.2",
+          "released": "2026-12-18",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.2/glitch-1.0.2-windows.zip",
+              "sha256": "588fc581ed23ad3e7083f443c682871be3025b72a10974756f15871cbd681973",
+              "size": 562602
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 10
+        },
         {
           "version": "1.0.1",
           "released": "2026-12-16",
