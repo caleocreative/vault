@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-18T16:29:46Z",
+  "generated": "2026-12-18T16:32:06Z",
   "packages": [
     {
       "id": "ascii",
@@ -810,6 +810,11 @@
               "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.2/heatmap-1.1.2-windows.zip",
               "sha256": "2db25cf645cde3bb52943d5c81df5af98239d4cbd688f6cf16303a8dda9a45a8",
               "size": 497479
+            },
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.1.2/heatmap-1.1.2-macos.zip",
+              "sha256": "f5162acb241764e4c06cacc52e6486d2bb80ff44300a81b490484854e8c440a5",
+              "size": 162654
             }
           },
           "notes": "- Safer in a show: if the graphics card refuses the memory for Soften, the picture stays and is shown without Soften instead of going black, errors inside the effect no longer reach Resolume, and broken pixels in 16 bpc clips come out transparent instead of spreading.\n- The picture is the same as in 1.1.1, with two wanted changes: when Flow goes back to 0, the palette waits a second and then glides back home, and Flow Sync 1/2 Beat now fades into the coldest colour instead of jumping from hot to cold.\n- Less CPU time per frame.\n- Comes with the 13 Resolume presets, as before.",
