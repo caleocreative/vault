@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-18T16:57:30Z",
+  "generated": "2026-12-19T14:50:11Z",
   "packages": [
     {
       "id": "ascii",
@@ -999,6 +999,68 @@
           },
           "digest": "sha256:8a683352299c04d08d2aac5028b5ae965c384fb418f763be1f79360187f9c7aa",
           "min_launcher": "1.0.0"
+        }
+      ]
+    },
+    {
+      "id": "mosh",
+      "kind": "ffgl",
+      "name": "Mosh",
+      "category": "Effects",
+      "summary": "Datamoshing, live: at a cut the new shot's motion smears the old picture, blocks melt and bloom like a broken video.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that datamoshes the clip live, without rendering anything first. It finds the clip's motion block by block the way a video encoder does and then plays a broken decoder: the blocks of its own last picture move with that motion and only part of the new picture comes through. Cuts are found by themselves: when the clip switches to a new shot, the new shot is held back and its motion pushes the old picture around, the classic datamosh. Mosh sets how much of each change is held back, Refresh how fast the clip comes back in chunks, Keyframe cleans up at once and Hold moshes on demand; Keyframe Every and Hold Every do both on the beat. Block Size, Search, Push, Smooth, Repeat, Still Gate and Drift shape the motion, Scatter, Broken Blocks, Block Change, Crunch and Color Bleed break it further. Show Motion shows what the blocks do as colours. Mix 0 passes the clip through untouched. All sizes are measured in picture heights, so the preview, a 1080p clip and a 4K output look the same. In Resolume it is called VJTK - Mosh.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.1.0/mosh-1.1.0-1.jpg",
+          "sha256": "c45d8fa5ee290c906883e9bdc5457094fa40bcb8ec79644174f677e5f34fbeab",
+          "size": 371028,
+          "caption": "After a cut the new shot's motion drags the old picture along",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.1.0/mosh-1.1.0-1-before.jpg",
+            "sha256": "edc84645f7ceb1a1212f3e81b599f9be5aba660106f2fee57ea1b4dcfbb6b1b9",
+            "size": 142751
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.1.0/mosh-1.1.0-2.jpg",
+          "sha256": "1491665653bc73be0ed7b7ad27997afe720260c6c5d623b942ffc00aa2447ca8",
+          "size": 462607,
+          "caption": "Blocks keep the way they moved and bloom out",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.1.0/mosh-1.1.0-2-before.jpg",
+            "sha256": "3405995f7511b26e8442a1e8d1a0adc6ea6353a87c445d10d58856d8077ab048",
+            "size": 136529
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.1.0/mosh-1.1.0-3.jpg",
+          "sha256": "b74a1d817a6a0d95e48f929b97b00b733e06bf05860a6128fc1af928f5500b9a",
+          "size": 427819,
+          "caption": "Broken and scattered blocks, a coarse residual",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.1.0/mosh-1.1.0-3-before.jpg",
+            "sha256": "5dded31b1788581e7d7b907e75d8ccc180703433236cbceee78b618bd3c03317",
+            "size": 158559
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-19",
+          "files": {
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.1.0/mosh-1.1.0-windows.zip",
+              "sha256": "4503d22a6e3c4edeca766f530edfdd5e5758dc03cbbdbf6a61dd10ed631ba7f0",
+              "size": 579216
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 10
         }
       ]
     },
