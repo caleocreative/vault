@@ -1,0 +1,1250 @@
+{
+  "format": "vjtk.store-index",
+  "version": 1,
+  "channel": "stable",
+  "generated": "2026-12-26T02:19:07Z",
+  "packages": [
+    {
+      "id": "ascii",
+      "kind": "ffgl",
+      "name": "ASCII",
+      "category": "Effects",
+      "summary": "Turns any clip into live ASCII art, your own text, a tile picture or all of them mixed.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that draws the clip as characters in a grid, live and at any size. Glyph sets: Classic ASCII (from . to @ as the picture gets brighter), Binary, Blocks, Dots, Own Text (type any text: sorted by ink, as written, or running through the cells), Tile Image (cut any picture into tiles: icons, bricks, a character sheet) and Combo, which mixes all of them cell by cell: at random, in patches, rows or columns, or by brightness, with a share for each set and cells that change their set on their own beat. Two fonts: the Dot Matrix look and the smooth DM Mono, with Weight, Bold Steps and Softness. Characters can shrink with the brightness, turn, sit in a brick layout or grow to double size where the picture is bright or dark. Colours from the clip, one tint, a two-colour gradient or the tiles' own colours; the clip can show behind the characters or be cut out around them. Glyph Jitter and Scatter make characters flicker or mix, Edge Boost and Soften shape what each cell sees. The grid scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC ASCII; it has its own ID, so both can stay installed. In Resolume it is called VJTK - ASCII.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-1.jpg",
+          "sha256": "7ab221f2714fe976cea5bb53f232029b986a5f50ead392aede5f20ee12fd70f2",
+          "size": 539730,
+          "caption": "Classic ASCII in the clip's own colours",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-1-before.jpg",
+            "sha256": "361b4e7940278fbe3063f68d3613000d4cb36c5686ceec255ae3872a1dad011f",
+            "size": 175912
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-2.jpg",
+          "sha256": "12ed07c45e84e2c4fb3e9358d920bceeee47993afa4711c66caa5bc0f2adebf3",
+          "size": 474311,
+          "caption": "Mono Tint in VJ Toolkit yellow, smaller cells",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-2-before.jpg",
+            "sha256": "807aca39dfc9f0ac1807a7228c4c5735b40218a605f5441854ab4fa3013a98ab",
+            "size": 204231
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-3.jpg",
+          "sha256": "2f3f029d5db29f7658bd8e3f051786ca0380ac0fc410f97b1f428b431ca2033a",
+          "size": 471760,
+          "caption": "Own Text in DM Mono, Gradient colours, Big Cells where it is bright",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-3-before.jpg",
+            "sha256": "7d920a803ec0436a8bd5e4acebb69d75b814c17405f21718a85f0f61be840c2f",
+            "size": 200773
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-4.jpg",
+          "sha256": "bef5ae618d49847079b1da1257c64ef77209b12e526ab36701fbfd8c3dcdd365",
+          "size": 482595,
+          "caption": "Tile Image: toy bricks in a brick layout, in the tiles' own colours",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-4-before.jpg",
+            "sha256": "f2ea66ada7721498d94e9a99a783ea44dbee658222f78979f5b51d3fcfed3b5b",
+            "size": 183695
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-5.jpg",
+          "sha256": "75a114fe2f4f8a7924cbc75c5784e900ee07a0a0b155ac2de06b35f9ad602b97",
+          "size": 507250,
+          "caption": "Own Text running through the cells, dark parts cut off",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-5-before.jpg",
+            "sha256": "92728075c83ee31fc0f2edd0006961b05b353385c0acc70585cea7a2f5a8d797",
+            "size": 204031
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-6.jpg",
+          "sha256": "2632891661fba9d681fc911023f5845ede02a6578ec15ceb56beee3d810939d7",
+          "size": 425015,
+          "caption": "Combo: ASCII, Binary, Blocks, Dots and Own Text mixed cell by cell, Big Cells where it is bright",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-6-before.jpg",
+            "sha256": "2fe212c1c1f1be9fb3dbf751ab65a5a48a19c29954865cf74bc5fec8b97638f2",
+            "size": 196661
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-macos.zip",
+              "sha256": "042f1e4d53ba1838152e5c60fc3f30bdcb708943b3a48cd34e1efc89b8ef8912",
+              "size": 374588
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ascii-1.0.0/ascii-1.0.0-windows.zip",
+              "sha256": "1c7abbf80329c20081257902c0963b89ec3a96b3da8215d3b427b9eabc53c0f0",
+              "size": 735250
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 18
+        }
+      ]
+    },
+    {
+      "id": "av_sync_test",
+      "kind": "tool",
+      "name": "AV Sync Test",
+      "summary": "Signal generator for audio/video sync and latency calibration: a flash and a beep on the same frame, on the screen, an output window and NDI.",
+      "description": "Signal generator for audio/video sync and latency calibration: a flash and a beep on the same frame, on the screen, an output window and NDI.",
+      "works_with": [
+        "ndi"
+      ],
+      "category": "prep",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/av_sync_test-1.0.0/av_sync_test-1.0.0.zip",
+              "sha256": "d9604adf5972d6fdb2cf1225120a7e37f96296cab26b21c30f6e02b5d4502ee4",
+              "size": 106976
+            }
+          },
+          "digest": "sha256:e92fa0acd9a3f8e19f409c9e56c730f68dbe587a369d0d9d4371ce2092dd372b",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "b2b2b2b2b",
+      "kind": "ffgl",
+      "name": "b2b2b2b2b",
+      "category": "Sources",
+      "summary": "Load up to five pictures into one clip, each one placed, sized, turned and faded on its own.",
+      "description": "A Resolume source (FFGL 2.1, Windows and Mac) with five picture slots, for the logos of a back to back set or anything else that belongs side by side. Each slot takes a PNG, JPEG, BMP or TGA and has its own Position X and Y (0 is the left or bottom edge, 1 the right or top edge), Size (1 is as large as the picture fits into the composition), Rotation and Opacity. Out of the box the five sit side by side without touching. Each picture can also go into a slice of the Advanced Output: pick it in the Slice list (read from Resolume like in Letrix), the picture sits in the middle of the slice as large as fits, turns with a turned slice, and is cut at the slice's edges when you make it larger. Pictures are read in the background and appear when they are ready, the previous one stays until then, so the output never stutters, also with very large files. Transparent PNGs keep clean edges. Everything is saved with the composition; a missing file shows next to its slot and appears by itself once it is there again. Successor of CC Back2Back with three slots; it has its own ID, so both can stay installed. In Resolume it is called VJTK - b2b2b2b2b and sits under Sources.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.0.0/b2b2b2b2b-1.0.0-1.jpg",
+          "sha256": "60df4530570313605d34e1b0f4daa585f18f14fed6c4b0b48ca31b2bce8c989a",
+          "size": 85769,
+          "caption": "Five pictures side by side: the logos of a b2b set, each in its own slot"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.0.0/b2b2b2b2b-1.0.0-2.jpg",
+          "sha256": "5a4d056f8c44ef09412b7056539761cf25700b8705040d54ff1ec4e1472a6e40",
+          "size": 115255,
+          "caption": "Every picture placed, sized, turned and faded on its own"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.0.0/b2b2b2b2b-1.0.0-macos.zip",
+              "sha256": "4c2b35cd105713c635354ae0eda68bc6b1381eec22642e146a4bd2ebe5f30758",
+              "size": 356712
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.0.0/b2b2b2b2b-1.0.0-windows.zip",
+              "sha256": "10028d2f323290aac91b4bd8bc72c40d5a0d9ccb6e76dc813db6f8f6c843a9aa",
+              "size": 775993
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "benday",
+      "kind": "ffgl",
+      "name": "Benday",
+      "category": "Sources",
+      "summary": "Moving halftone dots: a source that draws its own pattern and an effect that turns any clip into dots.",
+      "description": "Two Resolume plug-ins (FFGL 2.1, Windows and Mac) in one package. VJTK - Benday is a source: a grid of dots whose size follows a slowly moving field, like a printed halftone picture that breathes. VJTK - Benday FX is an effect and does the same with the clip: bright parts make big dots, dark parts small ones, Clip Color takes the colours from the clip. Seven shapes: Dot, Ring, Square, Diamond, Hexagon, Cross and Line. Grid sets the cell size, Angle turns the grid, Stagger shifts every second row, Cutoff hides the smallest dots. Draw them solid or as outlines, with or without glow. Two colours spread over the dots by Patches, Size, Field, Across, Down or Center, and Color Flow moves them along; Glow Color and Background have their own pickers, a transparent background works too. Five fields move the dots: Waves, Cloud, Grain, Blobs and Ripples, with Scale, Detail, Morph and Drift. Bands cut the field into contour steps that can flow. Pulse makes the dots jump on the beat of Resolume's clock or with the audio. Everything scales with the picture, so preview, 1080p and 4K look the same, and the movement never jumps, also after hours. In Resolume they are called VJTK - Benday (Sources) and VJTK - Benday FX (Effects).",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-1.jpg",
+          "sha256": "795354acb2f2214ee947898242639f39fff9b487cc324e0482cf41022c323dc3",
+          "size": 446634,
+          "caption": "The source out of the box: dots on a moving cloud, yellow and orange in patches"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-2.jpg",
+          "sha256": "75e694c1f7c86dd8f3f3d9b37b21b35043e03487e94b2b4b3eba37dfd64491cb",
+          "size": 391623,
+          "caption": "Waves with squares as outlines and glow"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-3.jpg",
+          "sha256": "4d9d9c3f7708c37fcd71c6f86cde7887c3e3dcb8a7ab8e6062cad5ed19c77707",
+          "size": 464493,
+          "caption": "Blobs with hexagons in a staggered grid"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-4.jpg",
+          "sha256": "f41e3431b36efa62c781d5ae976f2f512a14368af9a1d817e91b208c518ecf7b",
+          "size": 632792,
+          "caption": "Ripples cut into bands, drawn as rings"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-5.jpg",
+          "sha256": "1fd44bd60893de484103e6a903e588f33ff72ca637a2fb3b36765625dd54743e",
+          "size": 552789,
+          "caption": "The effect on a clip: bright parts make big dots",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-5-before.jpg",
+            "sha256": "f2ea66ada7721498d94e9a99a783ea44dbee658222f78979f5b51d3fcfed3b5b",
+            "size": 183695
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-6.jpg",
+          "sha256": "9c4c29f953c2252dd14eeb11275b4e43e8780d46377c3a354743ed8453ac809d",
+          "size": 280913,
+          "caption": "Clip Color: the dots take the colours of the clip",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-6-before.jpg",
+            "sha256": "14ddc6e687a7d9d837f75fbee85e3f06142f1d0dfc0db88e766ce033e01711b8",
+            "size": 171322
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-macos.zip",
+              "sha256": "31c3a80ff3851db20ddd4d58ed8bdf9b639b4d36c33b12188a39335a77e4cf0d",
+              "size": 339040
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/benday-1.0.0/benday-1.0.0-windows.zip",
+              "sha256": "148a49c42a30f91ebe4a8e8e03334c0ece7ef538da616872124afc01004dc432",
+              "size": 1149951
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 20
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "kind": "ae-extension",
+      "name": "Bridge",
+      "category": "After Effects",
+      "summary": "Builds After Effects comps from a Resolume Advanced Output preset and StageFlow.",
+      "description": "A dockable panel for After Effects 2025 and 2026. Pick a Resolume Advanced Output preset and, if you use it, a StageFlow document. The preview shows the composition, every output and the stage, you can zoom and move in it, and you tick the screens and looks you want. One click builds the After Effects project: one comp per slice, the composition with every slice in place, every output with rotation, flip, polygons and masks, pixel fixtures with their LED look, the StageFlow stage and every look mapped onto the composition. Build again after a change in Resolume: the comps are updated in place, your own layers stay, nothing is deleted. In After Effects you find it under Window > Extensions > VJTK Bridge.",
+      "works_with": [
+        "aftereffects",
+        "resolume"
+      ],
+      "requires_restart": "After Effects",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-1.0.0/bridge-1.0.0-1.png",
+          "sha256": "a2ebaa8eb5529fbe29b850b0c558aeb4a05882881e01964487a36c12bf85162e",
+          "size": 185576,
+          "caption": "Input: every slice of the preset on the composition, in the colour of its test pattern, pixel fixtures included"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-1.0.0/bridge-1.0.0-2.png",
+          "sha256": "b94b28559883d1f37bb6e41fbf436b0289c370ccb6f0645779a874daf17c434d",
+          "size": 126419,
+          "caption": "Output: what every screen sends, here the two pillars turned by 90 degrees to save room"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-1.0.0/bridge-1.0.0-3.png",
+          "sha256": "e00e44057af47ef5a2bf507e161cb7987e8681398b60520f47d513ad36e894bb",
+          "size": 132488,
+          "caption": "Stage: the looks of the StageFlow document, each with its focals and the slices they fill"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-1.0.0/bridge-1.0.0-4.png",
+          "sha256": "d04cef35a73f7f127733d5c16add9d73288628c35eb3729727ebf7987c3d9717",
+          "size": 287824,
+          "caption": "Zoom and move the preview: 24 pixel tubes of 120 pixels each, a double click on a row jumps to it"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/bridge-1.0.0/bridge-1.0.0-5.png",
+          "sha256": "54bf367740b07a3042ff2fad22ea059c3c1d34735a000b8d2151b03a6dbbf2a7",
+          "size": 211568,
+          "caption": "What one build makes in After Effects, here for the demo stage: 74 comps in five folders"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/bridge-1.0.0/bridge-1.0.0-macos.zip",
+              "sha256": "8a5aa009194e8a29e97ec5a9c36a1af2f33fb7ea2f8990e1be7a92b2429fa9c0",
+              "size": 494605
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/bridge-1.0.0/bridge-1.0.0-windows.zip",
+              "sha256": "0f7bc9588d33c06b0d8a2bd75cf30232879e90c9d5902f274b3282d7c035b784",
+              "size": 500251
+            }
+          },
+          "min_launcher": "1.0.4"
+        }
+      ]
+    },
+    {
+      "id": "bridge-script",
+      "kind": "ae-script",
+      "name": "Bridge Script",
+      "category": "After Effects",
+      "summary": "Bridge as a plain script file, without the dockable preview.",
+      "description": "The plain variant of Bridge: one script file for After Effects' own panel folder, without the big preview of the dockable panel. Load a Resolume Advanced Output XML and, if you use it, a StageFlow document. It builds the same comps as the panel: one comp per slice, the composition with every slice in place, a preview of every output with rotation, flip, polygons and masks, pixel fixtures with their LED look, the StageFlow stage and every look mapped onto the composition. Build again after a change in Resolume: the comps are updated in place, your own layers stay, nothing is deleted. In After Effects it is called VJTK Bridge.jsx, at the bottom of the Window menu.",
+      "works_with": [
+        "aftereffects",
+        "resolume"
+      ],
+      "requires_restart": "After Effects",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/bridge-script-1.0.0/bridge-script-1.0.0.zip",
+              "sha256": "9caacaab409755e0b5bd1c0850b32eeb2a94f6fbe09673a3bf8501888652d062",
+              "size": 27173
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "copycat",
+      "kind": "ffgl",
+      "name": "Copycat",
+      "category": "Effects",
+      "summary": "Copies the clip along curves and round rings, from a few times to thousands.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that copies the clip again and again. Four cloners work in a chain: two lines that lay copies along a curve and two rings that lay them round a centre, as a circle, an arc or a spiral. Each one can make the copies smaller, turn and twist them, and passes everything built so far on to the next, so a few controls give stars, feathers, tunnels, spirals, grids and kaleidoscopes. Shuffle picks new random values for one cloner or all of them, Drift does it by itself on a clock or on Resolume's beat, and every change glides. Echo lets the copies further along show the clip a moment later. Auto Fit keeps it all in the frame, Fold X and Fold Y mirror it, and 16 looks per bank are recalled with one button and saved with the composition. In Resolume it is called VJTK - Copycat.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-1.jpg",
+          "sha256": "582984fb69bf769301a98a399cdb72917a1331e9f725b23ebb33a79c5717ed84",
+          "size": 262384,
+          "caption": "Kaleido look with round clips",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-1-before.jpg",
+            "sha256": "f2ea66ada7721498d94e9a99a783ea44dbee658222f78979f5b51d3fcfed3b5b",
+            "size": 183695
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-2.jpg",
+          "sha256": "c7e6424bbd74ab948da4516759d26116dfa59ed218c2d6d1dc9c8d3c6be2397c",
+          "size": 193423,
+          "caption": "Feathers look",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-2-before.jpg",
+            "sha256": "14ddc6e687a7d9d837f75fbee85e3f06142f1d0dfc0db88e766ce033e01711b8",
+            "size": 171322
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-macos.zip",
+              "sha256": "a4b2516984ccb6f008b4cdd93656115f8723016fce921fd6ff13b6f82c637887",
+              "size": 308554
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/copycat-1.0.0/copycat-1.0.0-windows.zip",
+              "sha256": "239fafc5c621beae07876de0b9fcf381d15475dc962549e8bec4991b5ed35397",
+              "size": 760369
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 10
+        }
+      ]
+    },
+    {
+      "id": "crash_guard",
+      "kind": "tool",
+      "name": "Crash Guard",
+      "summary": "Watches Resolume while you play.",
+      "description": "Watches Resolume while you play. If it crashes, Crash Guard starts it again and brings back the clips that were on.",
+      "works_with": [
+        "resolume"
+      ],
+      "category": "backup",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/crash_guard-1.0.0/crash_guard-1.0.0.zip",
+              "sha256": "0c8bc19b213c81da99b7e2369e72a17b2f80f49706900ceb2b2a935cceaf81c8",
+              "size": 109503
+            }
+          },
+          "digest": "sha256:286c8516483b8bdb48cec2d15824d0c1b34d11f2cd589996579bb50529f8e74b",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "desklock",
+      "kind": "tool",
+      "name": "Desklock",
+      "summary": "Locks Resolume while you step away: a dark veil over its windows that follows them and lets no click or key through.",
+      "description": "Locks Resolume while you step away: a dark veil over its windows that follows them and lets no click or key through. Unlock with one click, the four corners, a PIN or a password. The output keeps playing.",
+      "works_with": [
+        "resolume"
+      ],
+      "category": "backup",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/desklock-1.0.0/desklock-1.0.0.zip",
+              "sha256": "eadc5184d30bdd7d80e2fe695c18830ae0c81fab1268cd477dbc42c70166f6fd",
+              "size": 148003
+            }
+          },
+          "digest": "sha256:2df5517203b3cf447af6754628cd3908f765d582f1eedf9e28b5a36f80ddcacc",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "envelope_editor",
+      "kind": "tool",
+      "name": "Enveloper",
+      "summary": "Edit and create Resolume envelope presets with precise control, or import grandMA3 phaser shapes.",
+      "description": "Edit and create Resolume envelope presets with precise control, or import grandMA3 phaser shapes.",
+      "works_with": [],
+      "category": "prep",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/envelope_editor-1.0.0/envelope_editor-1.0.0.zip",
+              "sha256": "b83e2b30e25fc775847dd57080c8136a0bbf1505861447337226875e6e7e1cfd",
+              "size": 114577
+            }
+          },
+          "digest": "sha256:ef4b4a1242a92c86085bf73c5871c05cddd6273250d73362d45cad748a80a4e6",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "extractor",
+      "kind": "tool",
+      "name": "Extractor",
+      "summary": "Backs up Resolume, Chaser, StageFlow and the VJ Toolkit saves into one dated folder or zip, and puts them back.",
+      "description": "Backs up Resolume, Chaser, StageFlow and the VJ Toolkit saves into one dated folder or zip, and puts them back.",
+      "works_with": [],
+      "category": "backup",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-24",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/extractor-1.0.0/extractor-1.0.0.zip",
+              "sha256": "f0c45038ccda89be2d0d27554da9bcb81d2e5afdfbeea5cf46d1b49a4ec43c84",
+              "size": 122723
+            }
+          },
+          "digest": "sha256:9614a7551ead789c5f18f8f007486bd86a8d080f46734ff80b82d83fe431df76",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "flashbang",
+      "kind": "ffgl",
+      "name": "Flashbang",
+      "category": "Effects",
+      "summary": "Strobe, flash and a solid colour (or blackout) in one effect, made for buttons, MIDI and DMX.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) with the three things you hit live. Hold Strobe and the clip flashes in Strobe Color, from 0.5 to 30 times a second or locked to Resolume's tempo (1/32 up to a whole bar); Strobe Latch keeps it going without holding the button. Between the flashes you see Gap Color, see-through at first, so the clip shows; make it black and it blinks white on black. Flash fires one hit in Flash Color that fades out by itself in Flash Fade. Hold Solid and a colour covers the clip, black at first, so it is a blackout with its own fade in and fade out; Solid Latch keeps it on. Solid is at the bottom, the strobe over it, the flash on top. The strobe decides every frame on its own: each cycle gets at least one lit frame, two flashes always have a dark frame between them, and a press shows on the very next frame. Letting go ends it on the next frame, and a flash never stays on. With nothing pressed the clip goes through bit for bit. Map any control to MIDI, DMX or OSC like any other parameter. In Resolume it is called VJTK - Flashbang.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-1.jpg",
+          "sha256": "8c37d6c566a737de6f22d17fb2212ab1f50f39729c718b5770c0052d342e1553",
+          "size": 210978,
+          "caption": "Strobe held at 10 a second, white at Level 0.85, 24 frames at 60 fps: each row one cycle, three lit and three clip"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-2.jpg",
+          "sha256": "e7510959365890c8f42b4b84c8c94e99f36557ce358bd0076c41df6c810b4206",
+          "size": 170716,
+          "caption": "Top row a flash fading out, then Solid fading to black and back, a tenth of a second per picture"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-macos.zip",
+              "sha256": "3c854909e243c84f67da27baaf18592379150406f0deba056fd757356acee069",
+              "size": 140870
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-windows.zip",
+              "sha256": "4ff873ffadfaec8efa1517a3c35663d7be1c7d3df97e07a4277501db76296a5f",
+              "size": 557085
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "glitch",
+      "kind": "ffgl",
+      "name": "Glitch",
+      "category": "Effects",
+      "summary": "Breaks any clip into glitch tiles and jumping blocks.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that cuts the clip into tiles, each holding a small copy of the picture, lets strips and blocks jump sideways, splits red, green and blue apart and lets the picture wobble. Seven controls: Amount sets everything at once, Warp, Cell Size, Blocks, RGB Split and Wobble set the parts, Speed lets the wobble flow and the blocks jump. Everything scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC Filtr Glitch, in one pass and lighter on the graphics card; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Glitch.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-1.jpg",
+          "sha256": "7198497d750595764dd27748e9424825699fc8760c0ef24b822606328e3cb7d9",
+          "size": 307025,
+          "caption": "Blocks only, without the tiles",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-1-before.jpg",
+            "sha256": "26627899036d3e444c51fbfdedd52eb76ab1235512f610f8fea6500c676e3159",
+            "size": 206371
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-2.jpg",
+          "sha256": "10eab74c9487bbdd47b6daf345cf1f45777c5b6a2fa37f231ae882294b1d9f22",
+          "size": 265560,
+          "caption": "Large tiles, 4 across, with blocks",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-2-before.jpg",
+            "sha256": "32a3bb07bd0cc2901760d23bda873539c93514416a848056b37f5ee84e1a7982",
+            "size": 179174
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-macos.zip",
+              "sha256": "a9d1908aad07d5e8d2d43f067fd5cbe778ed99c4443cc5764bcb36570aa94fe1",
+              "size": 152703
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/glitch-1.0.0/glitch-1.0.0-windows.zip",
+              "sha256": "d31f5ed5601fe39e22ca267da3205206d59c565cb6627b71bb914b327e64e58a",
+              "size": 565873
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 10
+        }
+      ]
+    },
+    {
+      "id": "heatmap",
+      "kind": "ffgl",
+      "name": "Heatmap",
+      "category": "Effects",
+      "summary": "Turns any clip into a live thermal camera picture, or into colour waves that flow with the beat.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that reads the brightness of the clip as temperature and paints it in a thermal camera palette, live and at any size. Ten palettes: White Hot, Black Hot, Ironbow, Rainbow HC, Arctic, Lava, Amber, RGB, Off Red and Waves. Waves runs red, green and blue along their own sine waves: Wave Count sets how many waves fit between cold and hot, Wave Split pulls the three channels apart (a little of it gives the blue and orange chrome look), Wave Level and Wave Depth set brightness and swing, and Clip Color lets the clip's own colours bend the waves. Flow turns any palette on its own, freely or locked to Resolume's BPM with Flow Sync (8 bars down to half a beat); after a change it glides onto the beat instead of jumping. Contrast steepens the temperature curve, Input Cycle turns the palette round, Keep Black leaves the coldest parts black. Soften blurs the temperature like a cheap sensor, cleanly and without grain; Soften by Luma blurs only the warm parts. The Sensor group adds the look of a real camera: Cell Size, blocky Sensor Noise, Sensor Warp and Sensor Speed. Mix blends back to the clip. Everything scales with the picture, so preview, a 1080p clip and a 4K output look the same. Successor of CC Heatmap; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Heatmap.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-1.jpg",
+          "sha256": "0ab56cb47737afbb2b8bd24ffeb94a0296e9af3c36b230e5338abe81cf6fe469",
+          "size": 274235,
+          "caption": "Ironbow, the classic thermal camera palette",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-1-before.jpg",
+            "sha256": "5d92acf27a3d0fed2e6d2f02076da1b0dcee6dcf8be8f136044ac91fb22ae72d",
+            "size": 223514
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-2.jpg",
+          "sha256": "ea3dc614cac0592b90e1d19f25e5c08f2d0a22f204675ac9292d7f9c29df8cfb",
+          "size": 347826,
+          "caption": "Rainbow HC",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-2-before.jpg",
+            "sha256": "7ba5892514f3b57a6efbaf3214cf89562b9f4f22b48d5b14ae705ddd82926059",
+            "size": 201427
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-3.jpg",
+          "sha256": "a56acbe513057b9d883f753f029eab5ba0c414a0eefc030c612067b4061b5248",
+          "size": 664611,
+          "caption": "Waves, a little Wave Split",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-3-before.jpg",
+            "sha256": "2e2406760585cbe16efe50ccf332edfab8c637182ad14d673e571b22bfc99591",
+            "size": 204772
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-macos.zip",
+              "sha256": "c3fce4d1322df13c7e0acd8c11dc907d2dbef59223c1b37d08f2315fb6abe436",
+              "size": 163782
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/heatmap-1.0.0/heatmap-1.0.0-windows.zip",
+              "sha256": "0e0f382fb6b8db51a615efb674b56cfc8dc3ef3c5d56d3d5ec8e543a35b44f67",
+              "size": 574916
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 13
+        }
+      ]
+    },
+    {
+      "id": "inserter",
+      "kind": "tool",
+      "name": "Inserter",
+      "summary": "Puts an Extractor backup back where Resolume, Chaser, StageFlow and the VJ Toolkit expect it, also on another computer.",
+      "description": "Puts an Extractor backup back where Resolume, Chaser, StageFlow and the VJ Toolkit expect it, also on another computer. Shows first what each file does.",
+      "works_with": [],
+      "category": "backup",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-24",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/inserter-1.0.0/inserter-1.0.0.zip",
+              "sha256": "1d46b21c2d607b577d82c8b18ae8e5db4347c46aff4a872723a04cc3b1932d24",
+              "size": 105988
+            }
+          },
+          "digest": "sha256:6502af34784d5bcbb53fffcb304e3233ed149257454f2a1f612162352483acff",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "letrix",
+      "kind": "ffgl",
+      "name": "Letrix",
+      "category": "Effects",
+      "summary": "Swiss poster type: typo and texture animation that reacts to your slices.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac). Letrix reads the slices of your Advanced Output and makes every screen one panel of an elastic grid: boxes spring to new sizes on the beat, the type stretches to fill them, contents jump as hard cuts and new grids scatter or sweep across all screens. Modes Grid, Letters, Stack and Relay, or Mix, where every slice runs its own mode and they swap on the jumps. Colour bars that multiply or screen over the type, pictures from the clip or a folder inside boxes, gaps and letters, type as a mask, grain, toner noise and rough edges. Draws only inside the slices or over the whole composition. Runs on Resolume's beat, on its own tempo or on the audio. In Resolume it is called VJTK - Letrix.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/letrix-1.0.0/letrix-1.0.0-1.jpg",
+          "sha256": "c754a385cd67b01bf3aab39067d01ec1d193baba642f8d4f766afe7ad456155d",
+          "size": 323322,
+          "caption": "Grid: every slice of the Advanced Output is one panel of the poster, neon bars over the type"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/letrix-1.0.0/letrix-1.0.0-2.jpg",
+          "sha256": "97323c0dfad995ef3a4c3b64ed22f293f898506785aa016784a54cf6ba357c69",
+          "size": 399304,
+          "caption": "Mix: every slice runs its own mode, and they swap on the jumps"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/letrix-1.0.0/letrix-1.0.0-3.jpg",
+          "sha256": "98a66166c1c125488baaccef6778582b9ebc379ae4f3e62941f0b088025cd8aa",
+          "size": 440193,
+          "caption": "Letters: one letter per box, stretched to fill it, inverted to neon yellow"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/letrix-1.0.0/letrix-1.0.0-4.jpg",
+          "sha256": "2861919dc2753253700d51d1abc57305d225d71f391005d47dfaadd9742ff4df",
+          "size": 421736,
+          "caption": "Slices Only: background, toner noise and inverted type only where your screens are"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/letrix-1.0.0/letrix-1.0.0-macos.zip",
+              "sha256": "b473b4638066af68bc1fb0cffa42453f0fb737bebfcfe3dac133dcf108c8d3e2",
+              "size": 651797
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/letrix-1.0.0/letrix-1.0.0-windows.zip",
+              "sha256": "0dd6b91eba8ff1575466809062afbecee94516ff7a45030b3d95ad0c95023ae0",
+              "size": 934287
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 10
+        }
+      ]
+    },
+    {
+      "id": "midi_convert",
+      "kind": "tool",
+      "name": "MIDI Convert",
+      "summary": "Makes Resolume MIDI mappings from macOS work on Windows, and the other way round.",
+      "description": "Makes Resolume MIDI mappings from macOS work on Windows, and the other way round.",
+      "works_with": [
+        "resolume"
+      ],
+      "category": "prep",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/midi_convert-1.0.0/midi_convert-1.0.0.zip",
+              "sha256": "777023c94c3a97191e0aea100308fc66942de49e40a3e61848f34c7027834525",
+              "size": 97080
+            }
+          },
+          "digest": "sha256:f40b3273ee524ce9514850a1cdf53f0d20a74c458b2764f1e67cea66b55ce8d6",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "mosh",
+      "kind": "ffgl",
+      "name": "Mosh",
+      "category": "Effects",
+      "summary": "Datamoshing, live: at a cut the new shot's motion smears the old picture, blocks melt and bloom like a broken video.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) that datamoshes the clip live, without rendering anything first. It finds the clip's motion block by block the way a video encoder does and then plays a broken decoder: the blocks of its own last picture move with that motion and only part of the new picture comes through. Cuts are found by themselves: when the clip switches to a new shot, the new shot is held back and its motion pushes the old picture around, the classic datamosh. Mosh sets how much of each change is held back, Refresh how fast the clip comes back in chunks, Keyframe cleans up at once and Hold moshes on demand; Keyframe Every and Hold Every do both on the beat. Block Size, Search, Push, Smooth, Repeat, Still Gate and Drift shape the motion, Scatter, Broken Blocks, Block Change, Crunch and Color Bleed break it further. Show Motion shows what the blocks do as colours. Mix 0 passes the clip through untouched. All sizes are measured in picture heights, so the preview, a 1080p clip and a 4K output look the same. In Resolume it is called VJTK - Mosh.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.0.0/mosh-1.0.0-1.jpg",
+          "sha256": "c45d8fa5ee290c906883e9bdc5457094fa40bcb8ec79644174f677e5f34fbeab",
+          "size": 371028,
+          "caption": "After a cut the new shot's motion drags the old picture along",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.0.0/mosh-1.0.0-1-before.jpg",
+            "sha256": "edc84645f7ceb1a1212f3e81b599f9be5aba660106f2fee57ea1b4dcfbb6b1b9",
+            "size": 142751
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.0.0/mosh-1.0.0-2.jpg",
+          "sha256": "1491665653bc73be0ed7b7ad27997afe720260c6c5d623b942ffc00aa2447ca8",
+          "size": 462607,
+          "caption": "Blocks keep the way they moved and bloom out",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.0.0/mosh-1.0.0-2-before.jpg",
+            "sha256": "3405995f7511b26e8442a1e8d1a0adc6ea6353a87c445d10d58856d8077ab048",
+            "size": 136529
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.0.0/mosh-1.0.0-3.jpg",
+          "sha256": "b74a1d817a6a0d95e48f929b97b00b733e06bf05860a6128fc1af928f5500b9a",
+          "size": 427819,
+          "caption": "Broken and scattered blocks, a coarse residual",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.0.0/mosh-1.0.0-3-before.jpg",
+            "sha256": "5dded31b1788581e7d7b907e75d8ccc180703433236cbceee78b618bd3c03317",
+            "size": 158559
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.0.0/mosh-1.0.0-macos.zip",
+              "sha256": "0075b0393e2bc9aa44c4ba60943cc89ea2aff584cf877881252b7628c8d683aa",
+              "size": 181691
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/mosh-1.0.0/mosh-1.0.0-windows.zip",
+              "sha256": "d4d636263cf5312a502b82b6f0958b621d62a55709780be3c78549c841a6d5ad",
+              "size": 582474
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 10
+        }
+      ]
+    },
+    {
+      "id": "output_combiner",
+      "kind": "tool",
+      "name": "Output Combiner",
+      "summary": "Adds the screens and Lumiverses of one Advanced Output preset to another.",
+      "description": "Adds the screens and Lumiverses of one Advanced Output preset to another. Nothing that is already there changes, the result is a new preset.",
+      "works_with": [
+        "resolume"
+      ],
+      "category": "mapping",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/output_combiner-1.0.0/output_combiner-1.0.0.zip",
+              "sha256": "8a43875709bfc2c1c667c09f89cb825bdd29e43aa0987c9267108c55ceea6cb5",
+              "size": 104876
+            }
+          },
+          "digest": "sha256:a1d3919b872ac6becb8352ea75faf044db3326e758783448212593ebf69a2c83",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "pixelsort",
+      "kind": "ffgl",
+      "name": "PixelSort",
+      "category": "Effects",
+      "summary": "Melts any clip into long sorted pixel streaks, live, with its own glitch.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) for the classic pixel sorting look. Along any angle, the runs of pixels whose brightness (or hue, saturation, red, green, blue) lies between two thresholds are truly sorted on the graphics card, however long they are, every frame. Sweep slides both thresholds at once, from the dark parts to the bright ones. Affect sorts what is inside or outside the thresholds, Sort By picks the value the pixels are ordered by, Order runs dark to bright, bright to dark or mirrored, Shuffle stirs the order with moving noise. Stretch pulls the streaks further, Light Stretch lets bright streaks run longer than dark ones (or the other way round), Smooth calms them, Pop adds colour and contrast, Pixel Size and Blocks give a chunky pixel-art grid, Strip Width makes the lines thicker, Gradient and Matte show the streaks as ramps or as a mask. Grow, Cycle, Feather and Noise make the streaks move. The Glitch group works on its own, with or without sorting: blocks of the picture jump sideways, their colour channels split and their hue turns, as often as Glitch Rate says. Detail sorts at half or a quarter of the size when a big output needs the time. Sizes scale with the picture, so preview, 1080p and 4K look the same. Successor of CC Pixel Sort; it has its own ID, so both can stay installed. In Resolume it is called VJTK - PixelSort.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-1.jpg",
+          "sha256": "2e2db22ae6bb89bf396052c1e52266ca45b816930773e64eb7d713c895177f3e",
+          "size": 260994,
+          "caption": "Sideways, everything but the darkest and brightest parts sorted, a little Stretch",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-1-before.jpg",
+            "sha256": "c77405f1870cd7edd123840e2af23264553d04d9afe08bb35c990d57ed952375",
+            "size": 210585
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-2.jpg",
+          "sha256": "802f10a0760925df6079fcafec2fead8901116e8015a63045fb7de6ea5cb2ba2",
+          "size": 172314,
+          "caption": "Downwards with Noise, the streaks break at moving places",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-2-before.jpg",
+            "sha256": "81d85a5ba4448018284b8b69588f1c400e0afddeb35369282a096666030e3696",
+            "size": 213002
+          }
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-3.jpg",
+          "sha256": "99e16f50201db08f49ec27e22f4d90c823a571b6a5e73e0a676132615c476fc3",
+          "size": 413672,
+          "caption": "To the left, bright streaks longer (Light Stretch), a little Shuffle and Glitch",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-3-before.jpg",
+            "sha256": "2fe212c1c1f1be9fb3dbf751ab65a5a48a19c29954865cf74bc5fec8b97638f2",
+            "size": 196661
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-macos.zip",
+              "sha256": "eee5690056597ffd668600136c4f8ea66c6a53f29b6ace4dec1642cd15196141",
+              "size": 161503
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/pixelsort-1.0.0/pixelsort-1.0.0-windows.zip",
+              "sha256": "f0d1d2a1564329526ede08156b697d0bf13e99279d4562126dd9fec518530c12",
+              "size": 569074
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 5
+        }
+      ]
+    },
+    {
+      "id": "preshow_check",
+      "kind": "tool",
+      "name": "Pre-Show Check",
+      "summary": "Checks the open Resolume composition before the show: missing, cut or cloud-only files, heavy codecs, oversized clips, Resolume, outputs and power.",
+      "description": "Checks the open Resolume composition before the show: missing, cut or cloud-only files, heavy codecs, oversized clips, Resolume, outputs and power. Says what to fix.",
+      "works_with": [
+        "resolume"
+      ],
+      "category": "prep",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/preshow_check-1.0.0/preshow_check-1.0.0.zip",
+              "sha256": "e47735d05141baa71b68c07d898ce212e88fc00e8d1ad48ee0d84a39215d4ac0",
+              "size": 174672
+            }
+          },
+          "digest": "sha256:09c80c0b1c022f33fdd3ee9c4d962bfbfd19e96451468b08fd9bad911804a6d1",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "refract",
+      "kind": "ffgl",
+      "name": "Refract",
+      "category": "Effects",
+      "summary": "Puts the clip behind fluted glass, waves, bubbles, bricks or a live layer (blend mode).",
+      "description": "A Resolume effect and a blend mode (FFGL 2.1, Windows and Mac) that show the clip through a glass pane, live and at any size. VJTK - Refract (effect): six maps shape the glass: Lamellas (fluted glass), Waves, Bubbles, Bricks, your own picture (Custom File, PNG, JPEG, BMP or TGA, 16-bit PNGs keep their fine steps) or the clip itself (Clip). Displace sets how far the clip moves inside the glass, Angle turns the glass, Bend bends the clip like a lens instead of shifting it, Jitter shakes it. Dispersion, Spread and Rainbow split the colours where the glass bends most, from three sharp colours to a smooth spectrum. Frost makes it frosted glass, Frost by Map only where the map moves the clip. Light Angle, Diffuse, Specular, Shininess and Edge Focus put light and shade on the glass edges, Mix blends back to the clip. VJTK - RefractMX (blend mode): the layer becomes the glass for everything below it, every frame: smoke, fire, lettering or crumpled foil push, bend, split and frost the picture underneath; Show Layer and Layer Blend put the layer itself on top. The look is the same in the preview, a 1080p clip and a 4K output, and Frost stays cheap even at full strength. A map file is read in the background, so loading one never makes the output stutter. Successor of CC Glass Refract; it has its own ID, so both can stay installed.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-1.jpg",
+          "sha256": "5cc708145b56e63452ad946058b2156b7af0b24c5e3fb7a99bf66426dd54f347",
+          "size": 442008,
+          "caption": "Lamellas: fluted glass with colour fringes",
+          "before": {
+            "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-1-before.jpg",
+            "sha256": "7fafcb4425ab840a13b3ae4a863a324a6d6b7f8aa4735e7e5a7ab38b17da46d5",
+            "size": 221526
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-macos.zip",
+              "sha256": "1c0fbb9c2aa6b5b2d0d591ea176066f8496d24acebaa9debc8c7636636042b76",
+              "size": 429662
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/refract-1.0.0/refract-1.0.0-windows.zip",
+              "sha256": "2ed32ffcefe418f46ff27845cbaa5b7cbf9184060a369a6581536e181065afe6",
+              "size": 1242131
+            }
+          },
+          "min_launcher": "1.0.4",
+          "presets": 12
+        }
+      ]
+    },
+    {
+      "id": "remapper",
+      "kind": "tool",
+      "name": "ReMapper",
+      "summary": "Resolume's Advanced Output with snapping, align, arrays and splits, written back into real presets.",
+      "description": "Resolume's Advanced Output with snapping, align, arrays and splits, written back into real presets. The Testmap on the same slices goes to a display, a file or NDI.",
+      "works_with": [
+        "resolume",
+        "ndi"
+      ],
+      "category": "mapping",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "released": "2026-12-26",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/remapper-1.0.1/remapper-1.0.1.zip",
+              "sha256": "fa5ec67e5a23b39bb4ac8920b8dff6ced1098990a5d3d04274c82a944d84cc70",
+              "size": 206389
+            }
+          },
+          "digest": "sha256:da9fb8b8f91367c4da62a3c30cdc8985a4fb245624895d8cc7b892bfff91966c",
+          "min_launcher": "1.0.7"
+        },
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/remapper-1.0.0/remapper-1.0.0.zip",
+              "sha256": "0d15ea1ee3dc248783a9b79d9dea686df3fd5fcee7f31a04971ba2a435387a08",
+              "size": 206048
+            }
+          },
+          "digest": "sha256:aab20b254c4ac786dd4221749f0d7b0fb5065eeaf05d612452b8b295fd238d8d",
+          "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "sliders",
+      "kind": "ffgl",
+      "name": "Sliders",
+      "category": "Effects",
+      "summary": "Ten free sliders to map and send out.",
+      "description": "A Resolume effect (FFGL 2.1, Windows and Mac) with ten sliders and no look of its own: the clip passes through bit for bit, in 8 and 16 bit. The sliders are there to be mapped. Resolume sends every move over its OSC output, so a slider in Resolume can drive something outside it, like the offset knob of LTC Cues, and like any other parameter it takes MIDI, OSC and the dashboard. Every slider runs from 0 to 1 and starts in the middle. Successor of CC Control Sliders; it has its own ID, so both can stay installed. In Resolume it is called VJTK - Sliders.",
+      "works_with": [
+        "resolume"
+      ],
+      "requires_restart": "Resolume",
+      "screenshots": [
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-1.jpg",
+          "sha256": "d51b81536feecc3bda2beb8ed1e7b429c5c53c6d89231bf45d01d7a34f59d2e6",
+          "size": 70137,
+          "caption": "The ten sliders, drawn like Resolume shows them, from 0 to 1, each starts in the middle"
+        },
+        {
+          "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-2.jpg",
+          "sha256": "da0535257cfaf247150e1829c5cf6af071b6ae7e76015b49714af9611e5c352e",
+          "size": 53757,
+          "caption": "A slider sent over OSC sets the cue offset in LTC Cues"
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-26",
+          "files": {
+            "macos": {
+              "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-macos.zip",
+              "sha256": "8998847ddbe94e9ac102d8f88727bfa9c5c6ca043fc2ab8dcbc2eee0cfbac3ef",
+              "size": 130769
+            },
+            "windows": {
+              "url": "https://github.com/caleocreative/vault/releases/download/sliders-1.0.0/sliders-1.0.0-windows.zip",
+              "sha256": "f9b04e36198cba672e86def9c88d233216ed0fd05660c3be58b57375e5264ae7",
+              "size": 550953
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "timebox",
+      "kind": "tool",
+      "name": "Timebox",
+      "summary": "The timetable of a show: who is on stage, how long still, who is next.",
+      "description": "The timetable of a show: who is on stage, how long still, who is next. Runs without its window, reports every set change to Gateway and can serve a stage display to a screen in the venue.",
+      "works_with": [],
+      "category": "show",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-25",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/timebox-1.0.0/timebox-1.0.0.zip",
+              "sha256": "e6e65ea728c823988f6dc8a226a78d3fb735f5c5a5a9a16d8b64822ae13b634e",
+              "size": 138607
+            }
+          },
+          "digest": "sha256:5fdfdf3a43b5a2b930b270f635e2f082f94a140610e021c9962403872959a8f3",
+          "min_launcher": "1.0.0"
+        }
+      ]
+    }
+  ],
+  "launcher": {
+    "version": "1.0.9",
+    "notes": "New: Report a bug, on the About page of the app and of every tool. It opens a mail with your versions filled in, and you send it yourself.\nNew: what a tool exports goes to Documents, VJ Toolkit, into a folder of its own.\nNew: the app counts how often it and each tool are started. It sends only these numbers, no ID and nothing about you or your work. You can turn this off in Settings, General.\nNew: links to the Discord server and to the privacy policy, on the About page.\nThe disclaimer at the start has new words and asks you twice.",
+    "download": {
+      "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.9/VJ-Toolkit-macos-arm64.dmg",
+      "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.9/VJ-Toolkit-windows-x64-setup.exe"
+    },
+    "files": {
+      "macos": {
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.9/VJ-Toolkit-1.0.9-macos-arm64.zip",
+        "sha256": "652797fa322d898b3cebb0d176f20102a491917b6c793064a264281fe8bcaaea",
+        "size": 227693985
+      },
+      "windows": {
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.9/VJ-Toolkit-windows-x64-setup.exe",
+        "sha256": "c43a217a60093925f89c5eab95d92dd362a6979bc97e4ea31060901501a6871c",
+        "size": 182682984
+      }
+    }
+  },
+  "coming_soon": [
+    {
+      "id": "backup_sync",
+      "kind": "tool",
+      "name": "Backup Sync",
+      "summary": "Keeps the backup computer like the main: copies the main's show folder to the backup's disk, and the backup's Resolume follows the main's composition.",
+      "category": "backup"
+    },
+    {
+      "id": "ma_sprites",
+      "kind": "tool",
+      "name": "MA Sprites",
+      "summary": "A GIF, a video or a few pictures as a little animated pixel-art window on grandMA3: crop, scale, fewer colours, a preview, then send it to the console over...",
+      "category": "fun"
+    },
+    {
+      "id": "midi_hub",
+      "kind": "tool",
+      "name": "MIDI Hub",
+      "summary": "All your MIDI controllers in one virtual MIDI device for Resolume.",
+      "category": "control"
+    },
+    {
+      "id": "shred",
+      "kind": "ffgl",
+      "name": "Shred",
+      "summary": "Tears the clip into streaks and fine threads, down and across, in blocks of changing sizes.",
+      "category": "Effects"
+    },
+    {
+      "id": "signal_scope",
+      "kind": "tool",
+      "name": "Signal Scope",
+      "summary": "See what arrives: every MIDI message from your controllers, Art-Net and sACN universes on the network with their senders and a graph per channel, and a...",
+      "category": "prep"
+    },
+    {
+      "id": "ltc_automator",
+      "kind": "tool",
+      "name": "LTC Cues",
+      "summary": "A timeline of OSC, Art-Net and Resolume webserver cues and keyframed Resolume values, driven by LTC, MTC or Art-Net timecode, Resolume's OSC clip position,...",
+      "category": "show"
+    },
+    {
+      "id": "ma_control",
+      "kind": "tool",
+      "name": "MA Control",
+      "summary": "Brings a Resolume composition onto a grandMA3: pick clips, columns and effects, MA Control builds the patch, sequences and a layout on the console, and the...",
+      "category": "control"
+    },
+    {
+      "id": "dmx_router",
+      "kind": "tool",
+      "name": "DMX Router",
+      "summary": "One DMX output for many networks.",
+      "category": "pixel"
+    },
+    {
+      "id": "pixelmapper3",
+      "kind": "tool",
+      "name": "Glowstick",
+      "summary": "Plays effects on LED fixtures, pixel by pixel and in time with the beat: phasers, a step sequencer, generators and videos in layers, with looks, shots and...",
+      "category": "pixel"
+    },
+    {
+      "id": "ltc_generator",
+      "kind": "tool",
+      "name": "LTC Generator",
+      "summary": "Timecode for the show: LTC on any audio output, Art-Net timecode to the console and MIDI timecode, at 23.976, 24, 25, 29.97, 29.97 DF, 30, 30 DF, 50 or 60 fps.",
+      "category": "show"
+    },
+    {
+      "id": "deck_control",
+      "kind": "tool",
+      "name": "Deck Control",
+      "summary": "Your Stream Deck as a Resolume controller: drag clips, columns and effects onto keys.",
+      "category": "control"
+    },
+    {
+      "id": "stage_previz",
+      "kind": "tool",
+      "name": "Stage Previz",
+      "summary": "Preview your Resolume Advanced Output in 3D: every slice a screen on the real stage, live over NDI, Syphon or Spout, with cameras and a fast realtime render.",
+      "category": "mapping"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "coming-soon",
+      "title": "Coming soon",
+      "message": "Backup Sync, Deck Control, DMX Router, Glowstick, LTC Cues, LTC Generator, MA Control, MA Sprites, MIDI Hub, Signal Scope, Stage Previz and the plug-in Shred",
+      "severity": "info"
+    }
+  ],
+  "starts": {
+    "url": "https://github.com/caleocreative/vault/releases/download/starts/",
+    "ids": [
+      "av_sync_test",
+      "crash_guard",
+      "desklock",
+      "envelope_editor",
+      "extractor",
+      "gateway",
+      "inserter",
+      "launcher",
+      "midi_convert",
+      "output_combiner",
+      "preshow_check",
+      "remapper",
+      "timebox"
+    ]
+  }
+}
