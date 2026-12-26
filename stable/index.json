@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-26T02:19:07Z",
+  "generated": "2026-12-26T03:39:17Z",
   "packages": [
     {
       "id": "ascii",
@@ -143,16 +143,16 @@
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.0.0/b2b2b2b2b-1.0.0-1.jpg",
-          "sha256": "60df4530570313605d34e1b0f4daa585f18f14fed6c4b0b48ca31b2bce8c989a",
-          "size": 85769,
-          "caption": "Five pictures side by side: the logos of a b2b set, each in its own slot"
+          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.0.0/b2b2b2b2b-1.0.0-4ad4a012-1.jpg",
+          "sha256": "fe37c7a4b101af2f21dc024086ee0bb73d99a35c3e69bbab201164a21be7fd01",
+          "size": 37340,
+          "caption": "Five pictures side by side, each in its own slot"
         },
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.0.0/b2b2b2b2b-1.0.0-2.jpg",
-          "sha256": "5a4d056f8c44ef09412b7056539761cf25700b8705040d54ff1ec4e1472a6e40",
-          "size": 115255,
-          "caption": "Every picture placed, sized, turned and faded on its own"
+          "url": "https://github.com/caleocreative/vault/releases/download/b2b2b2b2b-1.0.0/b2b2b2b2b-1.0.0-4ad4a012-2.jpg",
+          "sha256": "dcec659fda970d476609f6530156a62bc9a7ff8521c2d0b40952ca5175201046",
+          "size": 37657,
+          "caption": "Every picture placed, sized, rotated and faded on its own"
         }
       ],
       "versions": [
@@ -513,16 +513,10 @@
       "requires_restart": "Resolume",
       "screenshots": [
         {
-          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-1.jpg",
-          "sha256": "8c37d6c566a737de6f22d17fb2212ab1f50f39729c718b5770c0052d342e1553",
-          "size": 210978,
-          "caption": "Strobe held at 10 a second, white at Level 0.85, 24 frames at 60 fps: each row one cycle, three lit and three clip"
-        },
-        {
-          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-2.jpg",
-          "sha256": "e7510959365890c8f42b4b84c8c94e99f36557ce358bd0076c41df6c810b4206",
-          "size": 170716,
-          "caption": "Top row a flash fading out, then Solid fading to black and back, a tenth of a second per picture"
+          "url": "https://github.com/caleocreative/vault/releases/download/flashbang-1.0.0/flashbang-1.0.0-a4cd7d88-1.jpg",
+          "sha256": "a4cd7d88a29c2582df97e5d03ce6365db59472c10c1823e25f92942e086a44fd",
+          "size": 85342,
+          "caption": "The controls in Resolume, with the strobe held at 10 a second"
         }
       ],
       "versions": [
