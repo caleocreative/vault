@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-26T03:39:17Z",
+  "generated": "2026-12-26T04:20:17Z",
   "packages": [
     {
       "id": "ascii",
@@ -1110,22 +1110,22 @@
     }
   ],
   "launcher": {
-    "version": "1.0.9",
-    "notes": "New: Report a bug, on the About page of the app and of every tool. It opens a mail with your versions filled in, and you send it yourself.\nNew: what a tool exports goes to Documents, VJ Toolkit, into a folder of its own.\nNew: the app counts how often it and each tool are started. It sends only these numbers, no ID and nothing about you or your work. You can turn this off in Settings, General.\nNew: links to the Discord server and to the privacy policy, on the About page.\nThe disclaimer at the start has new words and asks you twice.",
+    "version": "1.0.10",
+    "notes": "Report a bug now also copies the error report with the last log lines, so you can paste it into the mail.\nThe settings are simpler. There is only one mode now, and the links to your folders are in Settings, General.\nThe Gateway tab always shows the nodes.\nInstall from file and the search in the Vault are gone.\nFixed: a plug-in with only one picture showed it too dark.",
     "download": {
-      "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.9/VJ-Toolkit-macos-arm64.dmg",
-      "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.9/VJ-Toolkit-windows-x64-setup.exe"
+      "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.10/VJ-Toolkit-macos-arm64.dmg",
+      "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.10/VJ-Toolkit-windows-x64-setup.exe"
     },
     "files": {
       "macos": {
-        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.9/VJ-Toolkit-1.0.9-macos-arm64.zip",
-        "sha256": "652797fa322d898b3cebb0d176f20102a491917b6c793064a264281fe8bcaaea",
-        "size": 227693985
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.10/VJ-Toolkit-1.0.10-macos-arm64.zip",
+        "sha256": "7729f1ce1647dddc99eda6e88437cda34254ee87b1df7a7f2b54fd034a8fbcb5",
+        "size": 227687609
       },
       "windows": {
-        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.9/VJ-Toolkit-windows-x64-setup.exe",
-        "sha256": "c43a217a60093925f89c5eab95d92dd362a6979bc97e4ea31060901501a6871c",
-        "size": 182682984
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.10/VJ-Toolkit-windows-x64-setup.exe",
+        "sha256": "ae3b24be6e2193b2d1243818fa7f140b7eae64533742e5cf425250020e38d9a3",
+        "size": 182693464
       }
     }
   },
