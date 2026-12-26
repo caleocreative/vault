@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-26T22:47:38Z",
+  "generated": "2026-12-26T22:48:01Z",
   "packages": [
     {
       "id": "ascii",
@@ -115,6 +115,19 @@
       ],
       "category": "prep",
       "versions": [
+        {
+          "version": "1.0.1",
+          "released": "2026-12-26",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/av_sync_test-1.0.1/av_sync_test-1.0.1.zip",
+              "sha256": "06a1dc61435ffdf39d01a3c01d10e356e43789ee67a95cb784bcf09790208aa2",
+              "size": 107148
+            }
+          },
+          "digest": "sha256:0cbcbed903cbdfff08aeb878f3df13f149a42f7bc2d17e3995cb6ae29395fc28",
+          "min_launcher": "1.0.7"
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-25",
