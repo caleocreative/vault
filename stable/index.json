@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-29T13:52:24Z",
+  "generated": "2026-12-29T13:52:45Z",
   "packages": [
     {
       "id": "ascii",
@@ -1286,6 +1286,19 @@
       "works_with": [],
       "category": "show",
       "versions": [
+        {
+          "version": "1.0.1",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/timebox-1.0.1/timebox-1.0.1.zip",
+              "sha256": "eff8a8a628fc1ada0d3986ab7a31b181879e9c732040a5e6fe461c5478984856",
+              "size": 137909
+            }
+          },
+          "digest": "sha256:3268a5d626385c8659a4f4b4eb9e952363209716cad8f406bc76f796b4c1cc37",
+          "min_launcher": "1.0.0"
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-25",
