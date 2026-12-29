@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-29T13:45:05Z",
+  "generated": "2026-12-29T13:49:25Z",
   "packages": [
     {
       "id": "ascii",
@@ -101,6 +101,32 @@
           },
           "min_launcher": "1.0.4",
           "presets": 18
+        }
+      ]
+    },
+    {
+      "id": "autosave",
+      "kind": "tool",
+      "name": "Autosave",
+      "summary": "Saves Resolume's composition by itself, every few minutes.",
+      "description": "Saves Resolume's composition by itself, every few minutes. For Resolume 7.29 or newer.",
+      "works_with": [
+        "resolume"
+      ],
+      "category": "backup",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/autosave-1.0.0/autosave-1.0.0.zip",
+              "sha256": "182d71c2afcfd60a9a7b23ffbdbfc60725bf144b7270f48e83a990dd67fc33e9",
+              "size": 87156
+            }
+          },
+          "digest": "sha256:6ae4b55e6c5128a334483ad95b01ff8f73820bf6a77bad21941db606e92a1014",
+          "min_launcher": "1.0.12"
         }
       ]
     },
@@ -418,12 +444,25 @@
       "kind": "tool",
       "name": "Crash Guard",
       "summary": "Watches Resolume while you play.",
-      "description": "Watches Resolume while you play. If it crashes, Crash Guard starts it again and brings back the clips that were on.",
+      "description": "Watches Resolume while you play. If it crashes, Crash Guard starts it again with the same composition and brings back the clips that were on.",
       "works_with": [
         "resolume"
       ],
       "category": "backup",
       "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/crash_guard-1.1.0/crash_guard-1.1.0.zip",
+              "sha256": "34285ebd73e0049a1162a41514dd45386c80d7c2baabf5ac44fefe5b1b8bd0ed",
+              "size": 118922
+            }
+          },
+          "digest": "sha256:7372a1bb26e1c56dc0fb7ada60008c0b3011e973b54ea290961b91625f319c7d",
+          "min_launcher": "1.0.12"
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-25",
@@ -757,6 +796,30 @@
       ]
     },
     {
+      "id": "ltc_generator",
+      "kind": "tool",
+      "name": "LTC Generator",
+      "summary": "Timecode for the show: LTC on any audio output, Art-Net timecode to the console and MIDI timecode, at 23.976, 24, 25, 29.97, 29.97 DF, 30, 30 DF, 50 or 60 fps.",
+      "description": "Timecode for the show: LTC on any audio output, Art-Net timecode to the console and MIDI timecode, at 23.976, 24, 25, 29.97, 29.97 DF, 30, 30 DF, 50 or 60 fps. Play, pause, loop, markers and presets, a second timecode, an LTC input and WAV export. Keeps playing if the toolkit crashes.",
+      "works_with": [],
+      "category": "show",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/ltc_generator-1.1.0/ltc_generator-1.1.0.zip",
+              "sha256": "e7f77e83ccb8522e2fce406226da8a2665739deabbacc78e68e575de558cc037",
+              "size": 176347
+            }
+          },
+          "digest": "sha256:d51e18850b96b6f7dbffff1d3a98c0cb107a73aac19c5a9817cb4eb51fd35a23",
+          "min_launcher": "1.0.12"
+        }
+      ]
+    },
+    {
       "id": "midi_convert",
       "kind": "tool",
       "name": "MIDI Convert",
@@ -953,6 +1016,19 @@
       ],
       "category": "prep",
       "versions": [
+        {
+          "version": "1.0.1",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/preshow_check-1.0.1/preshow_check-1.0.1.zip",
+              "sha256": "4eb8c60948208378b4d361bd634f72bae45c32be062445815faa0f0a402fcece",
+              "size": 167101
+            }
+          },
+          "digest": "sha256:d67e2350dd70af6c9d2cad8770304b85225f4745c8cd7d82ec2be411914de34f",
+          "min_launcher": "1.0.12"
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-25",
@@ -1207,13 +1283,6 @@
       "category": "pixel"
     },
     {
-      "id": "ltc_generator",
-      "kind": "tool",
-      "name": "LTC Generator",
-      "summary": "Timecode for the show: LTC on any audio output, Art-Net timecode to the console and MIDI timecode, at 23.976, 24, 25, 29.97, 29.97 DF, 30, 30 DF, 50 or 60 fps.",
-      "category": "show"
-    },
-    {
       "id": "deck_control",
       "kind": "tool",
       "name": "Deck Control",
@@ -1232,13 +1301,14 @@
     {
       "id": "coming-soon",
       "title": "Coming soon",
-      "message": "Backup Sync, Deck Control, DMX Router, Glowstick, LTC Cues, LTC Generator, MA Control, MA Sprites, MIDI Hub, Signal Scope, Stage Previz and the plug-in Shred",
+      "message": "Backup Sync, Deck Control, DMX Router, Glowstick, LTC Cues, MA Control, MA Sprites, MIDI Hub, Signal Scope, Stage Previz and the plug-in Shred",
       "severity": "info"
     }
   ],
   "starts": {
     "url": "https://github.com/caleocreative/vault/releases/download/starts/",
     "ids": [
+      "autosave",
       "av_sync_test",
       "crash_guard",
       "desklock",
@@ -1247,6 +1317,7 @@
       "gateway",
       "inserter",
       "launcher",
+      "ltc_generator",
       "midi_convert",
       "output_combiner",
       "preshow_check",
