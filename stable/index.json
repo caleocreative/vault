@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-29T13:52:45Z",
+  "generated": "2026-12-29T13:59:02Z",
   "packages": [
     {
       "id": "ascii",
@@ -1317,7 +1317,7 @@
   ],
   "launcher": {
     "version": "1.0.12",
-    "notes": "New at the bottom of the Library: the toolkit says if your computer is strong enough for it. Settings, Hardware shows the parts it looked at.\nThe toolkit knows which version of Resolume you have. When a tool needs a newer one for something, it says so and locks only that part.\nGateway: a Resolume Command can save, undo and redo, and play, pause or stop the whole composition. This needs Resolume 7.29.\nNew in the Vault: Autosave saves your Resolume composition every few minutes. LTC Generator is there too, for LTC, MTC and Art-Net timecode.\nFixed: stopping a tool could crash the app.",
+    "notes": "",
     "download": {
       "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.12/VJ-Toolkit-macos-arm64.dmg",
       "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.12/VJ-Toolkit-windows-x64-setup.exe"
