@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-26T22:48:01Z",
+  "generated": "2026-12-29T13:45:05Z",
   "packages": [
     {
       "id": "ascii",
@@ -1123,22 +1123,22 @@
     }
   ],
   "launcher": {
-    "version": "1.0.11",
-    "notes": "The app needs much less memory and work for the computer. With every tool open, memory went from 4.2 to 1.5 GB in our test on Windows.\nTool windows that other windows cover completely stop drawing. They come back as soon as a part of them shows.\nA closed tool window gives its graphics memory back after 10 seconds. The tool goes on.",
+    "version": "1.0.12",
+    "notes": "New at the bottom of the Library: the toolkit says if your computer is strong enough for it. Settings, Hardware shows the parts it looked at.\nThe toolkit knows which version of Resolume you have. When a tool needs a newer one for something, it says so and locks only that part.\nGateway: a Resolume Command can save, undo and redo, and play, pause or stop the whole composition. This needs Resolume 7.29.\nNew in the Vault: Autosave saves your Resolume composition every few minutes. LTC Generator is there too, for LTC, MTC and Art-Net timecode.\nFixed: stopping a tool could crash the app.",
     "download": {
-      "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.11/VJ-Toolkit-macos-arm64.dmg",
-      "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.11/VJ-Toolkit-windows-x64-setup.exe"
+      "macos": "https://github.com/caleocreative/vault/releases/download/app-1.0.12/VJ-Toolkit-macos-arm64.dmg",
+      "windows": "https://github.com/caleocreative/vault/releases/download/app-1.0.12/VJ-Toolkit-windows-x64-setup.exe"
     },
     "files": {
       "macos": {
-        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.11/VJ-Toolkit-1.0.11-macos-arm64.zip",
-        "sha256": "3e02477efc87af4c20158397d84e2e39b10928c123114a4150e0ce52370ec53d",
-        "size": 227698464
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.12/VJ-Toolkit-1.0.12-macos-arm64.zip",
+        "sha256": "af2ec43ada2788d542c5ba37dbba0386f343f6c4a6aca08e9367832cdcc79e7d",
+        "size": 227843865
       },
       "windows": {
-        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.11/VJ-Toolkit-windows-x64-setup.exe",
-        "sha256": "b158de85ed78e759fc067edb7e79fbf04df9986587529fcca2dc04f3f2c9b51a",
-        "size": 182713183
+        "url": "https://github.com/caleocreative/vault/releases/download/app-1.0.12/VJ-Toolkit-windows-x64-setup.exe",
+        "sha256": "68c0409eb440354ee3ba73a58c125aa085dec3f2763aa1256edcdfb5a1c4317a",
+        "size": 182819413
       }
     }
   },
