@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-29T13:49:25Z",
+  "generated": "2026-12-29T13:52:24Z",
   "packages": [
     {
       "id": "ascii",
@@ -141,6 +141,19 @@
       ],
       "category": "prep",
       "versions": [
+        {
+          "version": "1.0.2",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/av_sync_test-1.0.2/av_sync_test-1.0.2.zip",
+              "sha256": "ec5a5f77c6c47be2071e482fa98a3b6dcb0920447adfe0519bc2daed9919ced0",
+              "size": 106358
+            }
+          },
+          "digest": "sha256:2fc6bfb19f98680e110fdd46aaa9833767d2df92181fa71f28737f02c8cdb15e",
+          "min_launcher": "1.0.7"
+        },
         {
           "version": "1.0.1",
           "released": "2026-12-26",
@@ -490,6 +503,19 @@
       "category": "backup",
       "versions": [
         {
+          "version": "1.0.1",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/desklock-1.0.1/desklock-1.0.1.zip",
+              "sha256": "0565711be52b6ca0bf672e1d003c20ad07ee67a284ff4c336311af53b20678a4",
+              "size": 147283
+            }
+          },
+          "digest": "sha256:b52d9b474ad251c126540eaa9ee763085c1c7d6855c8be1cee2e5115d1b55b58",
+          "min_launcher": "1.0.7"
+        },
+        {
           "version": "1.0.0",
           "released": "2026-12-25",
           "files": {
@@ -514,6 +540,19 @@
       "category": "prep",
       "versions": [
         {
+          "version": "1.0.1",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/envelope_editor-1.0.1/envelope_editor-1.0.1.zip",
+              "sha256": "e70e32dd4a243515b8bafa0e0bd37d002482ff63f92445948e044db13c7faa36",
+              "size": 113807
+            }
+          },
+          "digest": "sha256:13ba153d5f3f81c6d7487284235e13f3f6b69d3f55f116f35848797fae67f333",
+          "min_launcher": "1.0.7"
+        },
+        {
           "version": "1.0.0",
           "released": "2026-12-25",
           "files": {
@@ -537,6 +576,19 @@
       "works_with": [],
       "category": "backup",
       "versions": [
+        {
+          "version": "1.0.1",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/extractor-1.0.1/extractor-1.0.1.zip",
+              "sha256": "bb9cfee8365f981b2a104fd699024984993cf38e7674f1f10d8812d18137629e",
+              "size": 122058
+            }
+          },
+          "digest": "sha256:e565e4cfd922191c160231367ff84a0cfbca129884e501a146c9aa64ac87ea6a",
+          "min_launcher": "1.0.7"
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-24",
@@ -723,6 +775,19 @@
       "category": "backup",
       "versions": [
         {
+          "version": "1.0.1",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/inserter-1.0.1/inserter-1.0.1.zip",
+              "sha256": "a9fb4260beba91aff7e61d1e5605cdbbe98a8cce5ecc5b00f3793aad21cda2bb",
+              "size": 105379
+            }
+          },
+          "digest": "sha256:94d706a881ec8ed017a2e960ca13b403a1788e99c8f764ca84e9c3ce579fef2e",
+          "min_launcher": "1.0.7"
+        },
+        {
           "version": "1.0.0",
           "released": "2026-12-24",
           "files": {
@@ -831,6 +896,19 @@
       "category": "prep",
       "versions": [
         {
+          "version": "1.0.1",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/midi_convert-1.0.1/midi_convert-1.0.1.zip",
+              "sha256": "9ae06b43153ec8c2199ad48b243b61a13f6ef99d85c76eaa757f8810b954b708",
+              "size": 96353
+            }
+          },
+          "digest": "sha256:e2c173a73c75640909aed53b38d55eea5d0ddc5418b6f7ee1c7185f6121d8d20",
+          "min_launcher": "1.0.7"
+        },
+        {
           "version": "1.0.0",
           "released": "2026-12-25",
           "files": {
@@ -923,6 +1001,19 @@
       ],
       "category": "mapping",
       "versions": [
+        {
+          "version": "1.0.1",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/output_combiner-1.0.1/output_combiner-1.0.1.zip",
+              "sha256": "55645e5c1c1d577055374e20d5713e2f5c2b3a7d887eaf6608e20f3ba0959500",
+              "size": 104164
+            }
+          },
+          "digest": "sha256:82cf37a1515c44a298ba50e84a546d13041d2d71b7fbbca946c0b6afd3084b6a",
+          "min_launcher": "1.0.7"
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-25",
@@ -1101,6 +1192,19 @@
       ],
       "category": "mapping",
       "versions": [
+        {
+          "version": "1.0.2",
+          "released": "2026-12-29",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/remapper-1.0.2/remapper-1.0.2.zip",
+              "sha256": "8d0d6ed8baeea243ec20091b3e451ba75a8ca97bce49c9b19a8447532a67704e",
+              "size": 205562
+            }
+          },
+          "digest": "sha256:a83ea0a0c99cb7f9c6fa514122109d33b0cfa54bb0bbe4ae15d16a86225cce3b",
+          "min_launcher": "1.0.7"
+        },
         {
           "version": "1.0.1",
           "released": "2026-12-26",
