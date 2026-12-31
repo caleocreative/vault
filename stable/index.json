@@ -2,7 +2,7 @@
   "format": "vjtk.store-index",
   "version": 1,
   "channel": "stable",
-  "generated": "2026-12-29T13:59:02Z",
+  "generated": "2026-12-31T21:36:01Z",
   "packages": [
     {
       "id": "ascii",
@@ -488,6 +488,36 @@
           },
           "digest": "sha256:286c8516483b8bdb48cec2d15824d0c1b34d11f2cd589996579bb50529f8e74b",
           "min_launcher": "1.0.7"
+        }
+      ]
+    },
+    {
+      "id": "deck_control",
+      "kind": "tool",
+      "name": "Deck Control",
+      "summary": "Your Stream Deck as a Resolume controller: drag clips, columns and effects onto keys.",
+      "description": "Your Stream Deck as a Resolume controller: drag clips, columns and effects onto keys. Every key is a pair of nodes in Gateway, so it can be extended there.",
+      "works_with": [
+        "resolume",
+        "streamdeck"
+      ],
+      "requires": [
+        "gateway"
+      ],
+      "category": "control",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-31",
+          "files": {
+            "any": {
+              "url": "https://github.com/caleocreative/vault/releases/download/deck_control-1.0.0/deck_control-1.0.0.zip",
+              "sha256": "3697a173d403f9d03806bdb8066aed94cfb04bc3002f1c7e69ad1c64d62c5e3a",
+              "size": 199340
+            }
+          },
+          "digest": "sha256:6ff24b6549838942cc7b83636d9c39c058036efffa77d1b8f3db8e4fd8f6f326",
+          "min_launcher": "1.0.12"
         }
       ]
     },
@@ -1400,13 +1430,6 @@
       "category": "pixel"
     },
     {
-      "id": "deck_control",
-      "kind": "tool",
-      "name": "Deck Control",
-      "summary": "Your Stream Deck as a Resolume controller: drag clips, columns and effects onto keys.",
-      "category": "control"
-    },
-    {
       "id": "stage_previz",
       "kind": "tool",
       "name": "Stage Previz",
@@ -1418,7 +1441,7 @@
     {
       "id": "coming-soon",
       "title": "Coming soon",
-      "message": "Backup Sync, Deck Control, DMX Router, Glowstick, LTC Cues, MA Control, MA Sprites, MIDI Hub, Signal Scope, Stage Previz and the plug-in Shred",
+      "message": "Backup Sync, DMX Router, Glowstick, LTC Cues, MA Control, MA Sprites, MIDI Hub, Signal Scope, Stage Previz and the plug-in Shred",
       "severity": "info"
     }
   ],
@@ -1428,6 +1451,7 @@
       "autosave",
       "av_sync_test",
       "crash_guard",
+      "deck_control",
       "desklock",
       "envelope_editor",
       "extractor",
